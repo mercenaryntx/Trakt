@@ -1,0 +1,681 @@
+{
+    "MediaContainer": {
+        "librarySectionID": "home",
+        "librarySectionTitle": "Discover",
+        "offset": 0,
+        "totalSize": 1,
+        "identifier": "tv.plex.provider.discover",
+        "size": 1,
+        "Metadata": [
+            {
+                "art": "https://metadata-static.plex.tv/1/gracenote/1b1091e95440e500b6f53eeffc1605ec.jpg",
+                "banner": "https://assets.fanart.tv/fanart/wuthering-heights-6965500be9b33.jpg",
+                "guid": "plex://movie/6694fe880e93ae4a502fba52",
+                "key": "/library/metadata/6694fe880e93ae4a502fba52",
+                "primaryExtraKey": "/library/metadata/6694fe880e93ae4a502fba52/extras/691661dc41ddfaf79e29e801",
+                "rating": 5.7,
+                "ratingKey": "6694fe880e93ae4a502fba52",
+                "studio": "MRC",
+                "summary": "A forbidden relationship unfolds between Cathy and Heathcliff, which develops from quiet longing to a dangerous pull of intense attraction, passion and increasing turmoil. Cathy and Heathcliff are at the center of a dramatically escalating relationship whose emotional course is getting further and further out of control.",
+                "tagline": "Come undone.",
+                "type": "movie",
+                "addedAt": 1770768000,
+                "audienceRating": 7.5,
+                "audienceRatingImage": "rottentomatoes://image.rating.upright",
+                "budget": 80000000,
+                "contentRating": "R",
+                "duration": 8160000,
+                "imdbRatingCount": 82691,
+                "originallyAvailableAt": "2026-02-11",
+                "publicPagesURL": "https://watch.plex.tv/movie/wuthering-heights-2026",
+                "ratingImage": "rottentomatoes://image.rating.rotten",
+                "revenue": 241601072,
+                "slug": "wuthering-heights-2026",
+                "thumb": "https://metadata-static.plex.tv/b/gracenote/bf01c2181fb4bc7e38a7f17fe03ac176.jpg",
+                "title": "Wuthering Heights",
+                "userState": false,
+                "year": 2026,
+                "CommonSenseMedia": [
+                    {
+                        "key": "/library/metadata/6694fe880e93ae4a502fba52/commonsensemedia",
+                        "oneLiner": "Intense, steamy (but not explicit) gothic romance.",
+                        "AgeRating": [
+                            {
+                                "age": 15,
+                                "rating": 5,
+                                "type": "official"
+                            }
+                        ]
+                    }
+                ],
+                "Image": [
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "background",
+                        "url": "https://metadata-static.plex.tv/1/gracenote/1b1091e95440e500b6f53eeffc1605ec.jpg"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "backgroundSquare",
+                        "url": "https://metadata-static.plex.tv/8/gracenote/8d7ddd28c56bfda104332de32f2a9d90.jpg"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "banner",
+                        "url": "https://assets.fanart.tv/fanart/wuthering-heights-6965500be9b33.jpg"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "clearLogo",
+                        "url": "https://metadata-static.plex.tv/1/683a142553/135d7aa0ad950833956378b6dc15e75a.png"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "clearLogoWide",
+                        "url": "https://metadata-static.plex.tv/1/683a142553/135d7aa0ad950833956378b6dc15e75a.png"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "coverArt",
+                        "url": "https://metadata-static.plex.tv/0/gracenote/0bc494b18b11213dabd791d9cdfa03eb.jpg"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "coverPoster",
+                        "url": "https://metadata-static.plex.tv/b/gracenote/bf01c2181fb4bc7e38a7f17fe03ac176.jpg"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "coverSquare",
+                        "url": "https://metadata-static.plex.tv/d/gracenote/d71d8956d6a7d4e081c380da48e7b91c.jpg"
+                    },
+                    {
+                        "alt": "Wuthering Heights",
+                        "type": "snapshot",
+                        "url": "https://metadata-static.plex.tv/4/gracenote/4d7795bc9ef0c253f45abf36515813c9.jpg"
+                    }
+                ],
+                "Genre": [
+                    {
+                        "filter": "genre=5d9c046c705e7a001e6c8d9a",
+                        "id": "5d9c046c705e7a001e6c8d9a",
+                        "key": "/library/categories/drama",
+                        "ratingKey": "genre_5d9c046c705e7a001e6c8d9a",
+                        "slug": "drama",
+                        "tag": "Drama",
+                        "type": "hub",
+                        "context": "tag.genre"
+                    },
+                    {
+                        "filter": "genre=5d9c046c705e7a001e6c8d9b",
+                        "id": "5d9c046c705e7a001e6c8d9b",
+                        "key": "/library/categories/romance",
+                        "ratingKey": "genre_5d9c046c705e7a001e6c8d9b",
+                        "slug": "romance",
+                        "tag": "Romance",
+                        "type": "hub",
+                        "context": "tag.genre"
+                    }
+                ],
+                "Guid": [
+                    {
+                        "id": "imdb://tt32897959"
+                    },
+                    {
+                        "id": "tmdb://1316092"
+                    },
+                    {
+                        "id": "tvdb://358301"
+                    }
+                ],
+                "Rating": [
+                    {
+                        "image": "imdb://image.rating",
+                        "type": "audience",
+                        "value": 6.1
+                    },
+                    {
+                        "image": "rottentomatoes://image.rating.rotten",
+                        "type": "critic",
+                        "value": 5.7
+                    },
+                    {
+                        "image": "rottentomatoes://image.rating.upright",
+                        "type": "audience",
+                        "value": 7.5
+                    },
+                    {
+                        "image": "themoviedb://image.rating",
+                        "type": "audience",
+                        "value": 6.655
+                    }
+                ],
+                "Country": [
+                    {
+                        "tag": "United States of America"
+                    },
+                    {
+                        "tag": "United Kingdom"
+                    }
+                ],
+                "Role": [
+                    {
+                        "id": "5d7768a2ad5437001f74b915",
+                        "order": 1,
+                        "slug": "margot-robbie",
+                        "tag": "Margot Robbie",
+                        "thumb": "https://metadata-static.plex.tv/1/people/112c3d5068242ee92ed3dddf9b1c991f.jpg",
+                        "role": "Cathy",
+                        "key": "/library/people/5d7768a2ad5437001f74b915",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7769e1fb0d55001f533216",
+                        "order": 2,
+                        "slug": "jacob-elordi",
+                        "tag": "Jacob Elordi",
+                        "thumb": "https://metadata-static.plex.tv/d/people/df243843965949c6b502cd1c0c056648.jpg",
+                        "role": "Heathcliff",
+                        "key": "/library/people/5d7769e1fb0d55001f533216",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7769ea594b2b001e6add47",
+                        "order": 3,
+                        "slug": "hong-chau",
+                        "tag": "Hong Chau",
+                        "thumb": "https://metadata-static.plex.tv/d/people/d3ee3d46247f28c5010bc1c2e23e4bc5.jpg",
+                        "role": "Nelly",
+                        "key": "/library/people/5d7769ea594b2b001e6add47",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f3ff4b504a86500409b1ecf",
+                        "order": 4,
+                        "slug": "alison-oliver",
+                        "tag": "Alison Oliver",
+                        "thumb": "https://metadata-static.plex.tv/5/people/57d80d499f7da615cd6169dbd735cc7a.jpg",
+                        "role": "Isabella",
+                        "key": "/library/people/5f3ff4b504a86500409b1ecf",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776846880197001ec96837",
+                        "order": 5,
+                        "slug": "shazad-latif",
+                        "tag": "Shazad Latif",
+                        "thumb": "https://metadata-static.plex.tv/c/people/cf1fb268018c0f4c704e1fc18d45c4e3.jpg",
+                        "role": "Edgar",
+                        "key": "/library/people/5d776846880197001ec96837",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77682a5af944001f1f7922",
+                        "order": 6,
+                        "slug": "martin-clunes",
+                        "tag": "Martin Clunes",
+                        "thumb": "https://metadata-static.plex.tv/8/people/8b964668cdd8f876813313e9f14da024.jpg",
+                        "role": "Mr. Earnshaw",
+                        "key": "/library/people/5d77682a5af944001f1f7922",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776c0bfb0d55001f57aff0",
+                        "order": 7,
+                        "slug": "ewan-mitchell",
+                        "tag": "Ewan Mitchell",
+                        "thumb": "https://metadata-static.plex.tv/e/people/ea68d822568dc8e0b102dc4dc12862dc.jpg",
+                        "role": "Joseph",
+                        "key": "/library/people/5d776c0bfb0d55001f57aff0",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77692e9ab54400214f0827",
+                        "order": 8,
+                        "slug": "amy-morgan",
+                        "tag": "Amy Morgan",
+                        "thumb": "https://metadata-static.plex.tv/2/people/27dcbf486fac907ee715427064931c7f.jpg",
+                        "role": "Zillah",
+                        "key": "/library/people/5d77692e9ab54400214f0827",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768af308bca002032fcf0",
+                        "order": 9,
+                        "slug": "jessica-knappett",
+                        "tag": "Jessica Knappett",
+                        "thumb": "https://metadata-static.plex.tv/a/people/a02ba0e9efe3ef8f3e8c55b8e93691ee.jpg",
+                        "role": "Mrs Burton",
+                        "key": "/library/people/5d7768af308bca002032fcf0",
+                        "type": "person"
+                    },
+                    {
+                        "id": "67d6eff989aceb3719816a37",
+                        "order": 10,
+                        "slug": "charlotte-mellington",
+                        "tag": "Charlotte Mellington",
+                        "thumb": "https://metadata-static.plex.tv/f/people/f601fea1b6289566c997fc871e49f385.jpg",
+                        "role": "Young Cathy",
+                        "key": "/library/people/67d6eff989aceb3719816a37",
+                        "type": "person"
+                    },
+                    {
+                        "id": "66a0b7bf99e0ba5cefbc5741",
+                        "order": 11,
+                        "slug": "owen-cooper-9",
+                        "tag": "Owen Cooper",
+                        "thumb": "https://metadata-static.plex.tv/9/people/901524df86bacf46ff92c56175451712.jpg",
+                        "role": "Young Heathcliff",
+                        "key": "/library/people/66a0b7bf99e0ba5cefbc5741",
+                        "type": "person"
+                    },
+                    {
+                        "id": "67afe8ab1c6c425c60fb4d7b",
+                        "order": 12,
+                        "slug": "vy-nguyen-5",
+                        "tag": "Vy Nguyen",
+                        "thumb": "https://metadata-static.plex.tv/8/people/8b8815d713e4366dd786ebb0d2722a7b.jpg",
+                        "role": "Young Nelly",
+                        "key": "/library/people/67afe8ab1c6c425c60fb4d7b",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f3fca86fea1a1003f9720c3",
+                        "order": 13,
+                        "slug": "millie-kent",
+                        "tag": "Millie Kent",
+                        "thumb": "https://metadata-static.plex.tv/d/people/d33ef13548346f68b8b27407d3a8a58c.jpg",
+                        "role": "Jane",
+                        "key": "/library/people/5f3fca86fea1a1003f9720c3",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776830961905001eb92f43",
+                        "order": 14,
+                        "slug": "vicki-pepperdine",
+                        "tag": "Vicki Pepperdine",
+                        "thumb": "https://metadata-static.plex.tv/1/people/1e209061a4e9158cd204f26db6680b25.jpg",
+                        "role": "Sister Mercy",
+                        "key": "/library/people/5d776830961905001eb92f43",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768283c3c2a001fbcb6ac",
+                        "order": 15,
+                        "slug": "paul-rhys",
+                        "tag": "Paul Rhys",
+                        "thumb": "https://metadata-static.plex.tv/9/people/91c5916586c11ec9d832d7d168a282f0.jpg",
+                        "role": "Heathcliff's Father",
+                        "key": "/library/people/5d7768283c3c2a001fbcb6ac",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77683c999c64001ec30e13",
+                        "order": 16,
+                        "slug": "robert-cawsey",
+                        "tag": "Robert Cawsey",
+                        "thumb": "https://metadata-static.plex.tv/1/people/19209b0c1eccdd2d4b8055dde66de3a5.jpg",
+                        "role": "Gallows Master",
+                        "key": "/library/people/5d77683c999c64001ec30e13",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f3fee91c63b480040d9ec59",
+                        "order": 17,
+                        "slug": "gabriel-bisset-smith",
+                        "tag": "Gabriel Bisset-Smith",
+                        "thumb": "https://metadata-static.plex.tv/b/people/b5a485d22009f7afb84299b52d1957cd.jpg",
+                        "role": "Hangman",
+                        "key": "/library/people/5f3fee91c63b480040d9ec59",
+                        "type": "person"
+                    },
+                    {
+                        "id": "69c2aec1532534c23a138314",
+                        "order": 18,
+                        "slug": "louie-benjamin-potts",
+                        "tag": "Louie Benjamin Potts",
+                        "thumb": "https://metadata-static.plex.tv/2/people/29165008ed8403c75ab78edac7abd710.jpg",
+                        "role": "Urchin 1",
+                        "key": "/library/people/69c2aec1532534c23a138314",
+                        "type": "person"
+                    },
+                    {
+                        "id": "66dab8fe358c46ae61a9868b",
+                        "order": 19,
+                        "slug": "treyston-braine",
+                        "tag": "Treyston Braine",
+                        "thumb": "https://metadata-static.plex.tv/7/people/79a5e820d360986f9d9edca37816dbcb.jpg",
+                        "role": "Urchin 2",
+                        "key": "/library/people/66dab8fe358c46ae61a9868b",
+                        "type": "person"
+                    },
+                    {
+                        "id": "6856bc0f84b1f590948f1f64",
+                        "order": 20,
+                        "slug": "jaydon-eastman",
+                        "tag": "Jaydon Eastman",
+                        "thumb": "https://metadata-static.plex.tv/f/people/f75fafbcb078fa52dd573bbecf431e95.jpg",
+                        "role": "Urchin 3",
+                        "key": "/library/people/6856bc0f84b1f590948f1f64",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5ec40b7024bfc80041c2a4db",
+                        "order": 21,
+                        "slug": "matt-green",
+                        "tag": "Matt Green",
+                        "thumb": "https://metadata-static.plex.tv/c/people/cbac4c203c853282723eda9387006ce2.jpg",
+                        "role": "Registrar",
+                        "key": "/library/people/5ec40b7024bfc80041c2a4db",
+                        "type": "person"
+                    },
+                    {
+                        "id": "69c2aec1532534c23a138316",
+                        "order": 22,
+                        "slug": "ian-mitchell-36",
+                        "tag": "Ian Mitchell",
+                        "role": "Older Groom",
+                        "key": "/library/people/69c2aec1532534c23a138316",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f3fd62986422500427c597b",
+                        "order": 23,
+                        "slug": "erin-barker-jones",
+                        "tag": "Erin Barker-Jones",
+                        "thumb": "https://metadata-static.plex.tv/0/people/0797d7396598309bf1351d4ec6f222f0.jpg",
+                        "role": "Young Bride",
+                        "key": "/library/people/5f3fd62986422500427c597b",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776845999c64001ec32465",
+                        "order": 24,
+                        "slug": "claire-ashton",
+                        "tag": "Claire Ashton",
+                        "thumb": "https://metadata-static.plex.tv/5/people/599b6bae3542b0eb8e9e181fe41c5190.jpg",
+                        "role": "Granny Smith (uncredited)",
+                        "key": "/library/people/5d776845999c64001ec32465",
+                        "type": "person"
+                    },
+                    {
+                        "id": "685d8574ce794c97f082c010",
+                        "order": 25,
+                        "slug": "andrew-charles-davis",
+                        "tag": "Andrew Charles Davis",
+                        "role": "Grave Digger 1 (uncredited)",
+                        "key": "/library/people/685d8574ce794c97f082c010",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f403bf0bf3e560040bb5ac0",
+                        "order": 26,
+                        "slug": "kevin-vose",
+                        "tag": "Kevin Vose",
+                        "role": "Vicar (uncredited)",
+                        "key": "/library/people/5f403bf0bf3e560040bb5ac0",
+                        "type": "person"
+                    },
+                    {
+                        "id": "661680084a3191ade189072a",
+                        "order": 27,
+                        "slug": "garry-sowerby-3",
+                        "tag": "Garry Sowerby",
+                        "role": "Extra",
+                        "key": "/library/people/661680084a3191ade189072a",
+                        "type": "person"
+                    }
+                ],
+                "Director": [
+                    {
+                        "id": "5d7768fd96b655001fdc7369",
+                        "slug": "emerald-fennell",
+                        "tag": "Emerald Fennell",
+                        "thumb": "https://metadata-static.plex.tv/b/people/b381c6207606c540e0a24c69b84c3ac4.jpg",
+                        "role": "Director",
+                        "key": "/library/people/5d7768fd96b655001fdc7369",
+                        "type": "person"
+                    }
+                ],
+                "Producer": [
+                    {
+                        "id": "5d7768a2ad5437001f74b915",
+                        "slug": "margot-robbie",
+                        "tag": "Margot Robbie",
+                        "thumb": "https://metadata-static.plex.tv/1/people/112c3d5068242ee92ed3dddf9b1c991f.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d7768a2ad5437001f74b915",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768fd96b655001fdc7369",
+                        "slug": "emerald-fennell",
+                        "tag": "Emerald Fennell",
+                        "thumb": "https://metadata-static.plex.tv/b/people/b381c6207606c540e0a24c69b84c3ac4.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d7768fd96b655001fdc7369",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776c21f617c9002017e05c",
+                        "slug": "tom-ackerley",
+                        "tag": "Tom Ackerley",
+                        "thumb": "https://metadata-static.plex.tv/e/people/e37a799d002fd43e8398c74fc114924f.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d776c21f617c9002017e05c",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776c21f617c9002017e05d",
+                        "slug": "josey-mcnamara",
+                        "tag": "Josey McNamara",
+                        "thumb": "https://metadata-static.plex.tv/b/people/bc22f4589286b5ce8ebd39a90a1c57a5.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d776c21f617c9002017e05d",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f3fd4b802101b0040edd358",
+                        "slug": "rosie-goodwin-1",
+                        "tag": "Rosie Goodwin",
+                        "role": "Producer",
+                        "key": "/library/people/5f3fd4b802101b0040edd358",
+                        "type": "person"
+                    }
+                ],
+                "Writer": [
+                    {
+                        "id": "5dcd37993bb54a001f852a56",
+                        "slug": "emily-bronte",
+                        "tag": "Emily Brontë",
+                        "thumb": "https://metadata-static.plex.tv/people/5dcd37993bb54a001f852a56.jpg",
+                        "role": "Novel",
+                        "key": "/library/people/5dcd37993bb54a001f852a56",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768fd96b655001fdc7369",
+                        "slug": "emerald-fennell",
+                        "tag": "Emerald Fennell",
+                        "thumb": "https://metadata-static.plex.tv/b/people/b381c6207606c540e0a24c69b84c3ac4.jpg",
+                        "role": "Screenplay",
+                        "key": "/library/people/5d7768fd96b655001fdc7369",
+                        "type": "person"
+                    }
+                ],
+                "Studio": [
+                    {
+                        "tag": "MRC"
+                    },
+                    {
+                        "tag": "LuckyChap Entertainment"
+                    },
+                    {
+                        "tag": "Lie Still"
+                    },
+                    {
+                        "tag": "Warner Bros. Pictures"
+                    },
+                    {
+                        "tag": "Domain Entertainment"
+                    }
+                ],
+                "AvailabilityPlatform": [
+                    {
+                        "platform": "apple-itunes",
+                        "platformClearLogo": "https://provider-static.plex.tv/discover/logos/p/apple-itunes-wide.png",
+                        "platformColorLogo": "https://provider-static.plex.tv/discover/logos/p/apple-itunes-rectangle.png",
+                        "platformColorThumb": "https://provider-static.plex.tv/discover/logos/p/apple-itunes.png",
+                        "priority": 50,
+                        "promoted": true,
+                        "title": "Apple TV",
+                        "type": 2,
+                        "popular": true
+                    }
+                ],
+                "Review": [
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "https://www.filmspotting.net/episodes-archive/2026/2/20-1053-wuthering-heights-how-green-valley",
+                        "source": "Filmspotting",
+                        "tag": "Adam Kempenaar",
+                        "text": "How can a movie that wants so badly to titillate and arouse be so tame?"
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://crookedmarquee.com/review-wuthering-heights/",
+                        "source": "Crooked Marquee",
+                        "tag": "Kimber Myers",
+                        "text": "This is a horny, hollow reworking, but that seems to be entirely what Fennell is going for."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "https://www.theatlantic.com/culture/2026/02/wuthering-heights-emerald-fennell-margot-robbie-film-adaptation/686081/",
+                        "source": "The Atlantic",
+                        "tag": "Sophie Gilbert",
+                        "text": "Everyone is 12. Why has Emerald Fennell adapted one of the more chasmic and ambitious tragedies in English literature into a poppy, gooey, thuddingly literal work of sexy fan fiction? Everyone is … you get it."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "https://chicagoreader.com/film-tv/movie-review/review-wuthering-heights/",
+                        "source": "Chicago Reader",
+                        "tag": "Noah Berlatsky",
+                        "text": "It is difficult to recommend a movie that goes so far out of its way to be more racist than its 19th-century source material."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "https://www.theringer.com/2026/02/17/movies/wuthering-heights-review-emerald-fennell-saltburn-promising-young-woman",
+                        "source": "The Ringer",
+                        "tag": "Adam Nayman",
+                        "text": "Robbie and Elordi are beautiful camera subjects and capable movie stars but may as well be Masterpiece Theatre action figures (or Barbie dolls) given how clumsily they're wielded here."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.salon.com/2026/02/14/emerald-fennells-wuthering-heights-is-a-readers-dream/",
+                        "source": "Salon.com",
+                        "tag": "Coleman Spilde",
+                        "text": "A great film because it doesn't try to be anything more than a feeling, transmitted with the utmost sincerity and beauty."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.npr.org/2026/02/12/nx-s1-5707256/wuthering-heights-goat-movies-this-weekend",
+                        "source": "NPR",
+                        "tag": "Glen Weldon",
+                        "text": "It's all breathlessly overheated, styled to the gods, and it looks great. If the film never quite reaches escape velocity, any scene featuring Alison Oliver's bookish, hilariously intense Isabella easily achieves, and maintains, cruising altitude."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.baltimoremagazine.com/section/artsentertainment/movie-review-wuthering-heights/",
+                        "source": "New York Magazine/Vulture",
+                        "tag": "Max Weiss",
+                        "text": "The resulting film is a bit silly, very sexy, visually decadent, and, yes, wonderful."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.bloomberg.com/news/articles/2026-02-11/-wuthering-heights-remake-is-romance-fans-superhero-moment?srnd=undefined",
+                        "source": "Bloomberg News",
+                        "tag": "Esther Zuckerman",
+                        "text": "If you love the book, the movie can be frustrating, but it works best if you try to put the text out of your brain and just enjoy the pleasures of the towering Elordi lifting Robbie with one hand by her corset."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.npr.org/transcripts/nx-s1-5712290",
+                        "source": "Pop Culture Happy Hour (NPR Podcast)",
+                        "tag": "Linda Holmes",
+                        "text": "Nobody makes art not wanting to provoke anything. I like the fact that [Emerald Fennell] is really provoking the gut."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.aarp.org/entertainment/television/what-to-watch-best-new-movies-shows-streaming.html",
+                        "source": "AARP Movies for Grownups",
+                        "tag": "Thelma Adams",
+                        "text": "Meet Emily Brontë's Euphoria. That's how director Emerald (Saltburn) Fennell's swoony reimagining of the author's transgressive, thorny 1837 novel struck me."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.wsj.com/arts-culture/film/wuthering-heights-review-emerald-fennells-emphasis-on-longing-71c42da6",
+                        "source": "Wall Street Journal",
+                        "tag": "Kyle Smith",
+                        "text": "When you've got two actors as luminous as Ms. Robbie and Mr. Elordi, you don't need them to say clever things, and they don't."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "http://moviefreak.com/wuthering-heights-2026-movie-review/",
+                        "source": "MovieFreak.com",
+                        "tag": "Sara Michelle Fetters",
+                        "text": "If there's a textbook definition of the term \"maximalist,\" this motion picture would be it."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "https://keithuhlich.substack.com/p/wuthering-heightsgood-luck-have-fun",
+                        "source": "(All (Parentheses)) (Substack)",
+                        "tag": "Keith Uhlich",
+                        "text": "It often feels like we're watching a mo-pic incarnation of the smutty scratchings doodled in the margins of a science textbook by a bored middle-schooler."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.thetraverstake.com/featured/wuthering-heights/",
+                        "source": "The Travers Take",
+                        "tag": "Peter Travers",
+                        "text": "Margot Robbie and Jacob Eloridi get steamy in Emerald Fennell's overheated but undercooked take on Emily Brontë's classic Gothic romance in which they suck each other's faces with a wild, porny abandon that would shock Victorians. No complaints here."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.detroitnews.com/story/entertainment/movies/2026/02/11/wuthering-heights-review-classic-novel-gets-big-screen-glow-up/88622384007/",
+                        "source": "Detroit News",
+                        "tag": "Adam Graham",
+                        "text": "This is a large-scale costume drama with an epic scope, and Fennell makes sure it's anything but stodgy."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://slate.com/culture/2026/02/wuthering-heights-movie-2026-review-margot-robbie-jacob-elordi.html",
+                        "source": "Slate",
+                        "tag": "Dana Stevens",
+                        "text": "There's fun to be found in this pulpy, carnal, proudly idiotic \"Wuthering Heights.\""
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://newrepublic.com/article/206337/emerald-fennell-wuthering-heights-fan-fiction",
+                        "source": "The New Republic",
+                        "tag": "Annie Berke",
+                        "text": "The final product, all said, is a visually rich, transportive, if simplistic, story of love denied."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.youtube.com/watch?v=hSkSk4cb54Q",
+                        "source": "Kermode and Mayo's Take (YouTube)",
+                        "tag": "Mark Kermode",
+                        "text": "The real surprise in the casting is Martin Clunes. I think he steals the show."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "https://www.nytimes.com/2026/02/12/movies/wuthering-heights-review-margot-robbie-amok-on-the-moors.html",
+                        "source": "New York Times",
+                        "tag": "Manohla Dargis",
+                        "text": "[Fennell] tosses out ideas about women, men, sex, freedom and dominance, even while eliding the question of Heathcliff's race, and trying to transmit the power of Brontë's writing visually."
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Trakt.Client/Trakt.Client.csproj" />
+    <Project Path="src/Trakt.Data/Trakt.Data.csproj" />
+  </Folder>
+</Solution>

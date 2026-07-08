@@ -1,0 +1,650 @@
+{
+    "MediaContainer": {
+        "librarySectionID": "home",
+        "librarySectionTitle": "Discover",
+        "offset": 0,
+        "totalSize": 1,
+        "identifier": "tv.plex.provider.discover",
+        "size": 1,
+        "Metadata": [
+            {
+                "art": "https://metadata-static.plex.tv/4/gracenote/4fb0b8588f77b485286682fbab60bfe1.jpg",
+                "guid": "plex://movie/66d3f92a96f3a722ecbd8f01",
+                "key": "/library/metadata/66d3f92a96f3a722ecbd8f01",
+                "primaryExtraKey": "/library/metadata/66d3f92a96f3a722ecbd8f01/extras/6973d282990c979c8928e604",
+                "rating": 9.4,
+                "ratingKey": "66d3f92a96f3a722ecbd8f01",
+                "studio": "Black Bear Pictures",
+                "summary": "A talented piano tuner who suffers from hyperacusis discovers an unexpected aptitude for cracking safes, turning his life upside down.",
+                "tagline": "Everybody has one hidden talent.",
+                "type": "movie",
+                "addedAt": 1779321600,
+                "audienceRating": 9.4,
+                "audienceRatingImage": "rottentomatoes://image.rating.upright",
+                "budget": 7000000,
+                "contentRating": "R",
+                "duration": 6480000,
+                "imdbRatingCount": 12164,
+                "originallyAvailableAt": "2026-05-21",
+                "publicPagesURL": "https://watch.plex.tv/movie/tuner-2026",
+                "ratingImage": "rottentomatoes://image.rating.ripe",
+                "revenue": 1896557,
+                "slug": "tuner-2026",
+                "thumb": "https://metadata-static.plex.tv/b/gracenote/b25bc713dd845aa78ba654a742de502d.jpg",
+                "title": "Tuner",
+                "userState": false,
+                "year": 2026,
+                "CommonSenseMedia": [
+                    {
+                        "key": "/library/metadata/66d3f92a96f3a722ecbd8f01/commonsensemedia",
+                        "oneLiner": "Heist thriller is sonically sublime; drugs, smoking, nudity.",
+                        "AgeRating": [
+                            {
+                                "age": 15,
+                                "rating": 5,
+                                "type": "official"
+                            }
+                        ]
+                    }
+                ],
+                "Image": [
+                    {
+                        "alt": "Tuner",
+                        "type": "background",
+                        "url": "https://metadata-static.plex.tv/4/gracenote/4fb0b8588f77b485286682fbab60bfe1.jpg"
+                    },
+                    {
+                        "alt": "Tuner",
+                        "type": "backgroundSquare",
+                        "url": "https://metadata-static.plex.tv/8/gracenote/8dda8507487537d855ff6ed9d68b7d75.jpg"
+                    },
+                    {
+                        "alt": "Tuner",
+                        "type": "clearLogo",
+                        "url": "https://metadata-static.plex.tv/b/683a142553/ba3abad3ca0acab561f950692df54c58.png"
+                    },
+                    {
+                        "alt": "Tuner",
+                        "type": "clearLogoWide",
+                        "url": "https://metadata-static.plex.tv/b/683a142553/ba3abad3ca0acab561f950692df54c58.png"
+                    },
+                    {
+                        "alt": "Tuner",
+                        "type": "coverArt",
+                        "url": "https://metadata-static.plex.tv/8/gracenote/8bdd0a5f1ad3e57306931a69c7a6822f.jpg"
+                    },
+                    {
+                        "alt": "Tuner",
+                        "type": "coverPoster",
+                        "url": "https://metadata-static.plex.tv/b/gracenote/b25bc713dd845aa78ba654a742de502d.jpg"
+                    },
+                    {
+                        "alt": "Tuner",
+                        "type": "coverSquare",
+                        "url": "https://metadata-static.plex.tv/b/gracenote/b6c9f1e26c998752ccf860a6bf40b8b4.jpg"
+                    },
+                    {
+                        "alt": "Tuner",
+                        "type": "snapshot",
+                        "url": "https://metadata-static.plex.tv/7/gracenote/70697a8f0e5849972e3305be80fe6817.jpg"
+                    }
+                ],
+                "Genre": [
+                    {
+                        "filter": "genre=5d9c046c08fddd001f28ab90",
+                        "id": "5d9c046c08fddd001f28ab90",
+                        "key": "/library/categories/crime",
+                        "ratingKey": "genre_5d9c046c08fddd001f28ab90",
+                        "slug": "crime",
+                        "tag": "Crime",
+                        "type": "hub",
+                        "context": "tag.genre"
+                    },
+                    {
+                        "filter": "genre=5d9c046c705e7a001e6c8d9a",
+                        "id": "5d9c046c705e7a001e6c8d9a",
+                        "key": "/library/categories/drama",
+                        "ratingKey": "genre_5d9c046c705e7a001e6c8d9a",
+                        "slug": "drama",
+                        "tag": "Drama",
+                        "type": "hub",
+                        "context": "tag.genre"
+                    },
+                    {
+                        "filter": "genre=5da05bf556341e001e11b8ee",
+                        "id": "5da05bf556341e001e11b8ee",
+                        "key": "/library/categories/music",
+                        "ratingKey": "genre_5da05bf556341e001e11b8ee",
+                        "slug": "music",
+                        "tag": "Music",
+                        "type": "hub",
+                        "context": "tag.genre"
+                    },
+                    {
+                        "filter": "genre=5d9c046c2192ba001f2ff6c5",
+                        "id": "5d9c046c2192ba001f2ff6c5",
+                        "key": "/library/categories/thriller",
+                        "ratingKey": "genre_5d9c046c2192ba001f2ff6c5",
+                        "slug": "thriller",
+                        "tag": "Thriller",
+                        "type": "hub",
+                        "context": "tag.genre"
+                    },
+                    {
+                        "filter": "genre=5d9c046c705e7a001e6c8d9b",
+                        "id": "5d9c046c705e7a001e6c8d9b",
+                        "key": "/library/categories/romance",
+                        "ratingKey": "genre_5d9c046c705e7a001e6c8d9b",
+                        "slug": "romance",
+                        "tag": "Romance",
+                        "type": "hub",
+                        "context": "tag.genre"
+                    }
+                ],
+                "Guid": [
+                    {
+                        "id": "imdb://tt33296751"
+                    },
+                    {
+                        "id": "tmdb://1340206"
+                    },
+                    {
+                        "id": "tvdb://359822"
+                    }
+                ],
+                "Rating": [
+                    {
+                        "image": "imdb://image.rating",
+                        "type": "audience",
+                        "value": 7.3
+                    },
+                    {
+                        "image": "rottentomatoes://image.rating.ripe",
+                        "type": "critic",
+                        "value": 9.4
+                    },
+                    {
+                        "image": "rottentomatoes://image.rating.upright",
+                        "type": "audience",
+                        "value": 9.4
+                    },
+                    {
+                        "image": "themoviedb://image.rating",
+                        "type": "audience",
+                        "value": 7.169
+                    }
+                ],
+                "Country": [
+                    {
+                        "tag": "Canada"
+                    },
+                    {
+                        "tag": "United States of America"
+                    }
+                ],
+                "Role": [
+                    {
+                        "id": "5f3fc73086422500427afd67",
+                        "order": 1,
+                        "slug": "leo-woodall",
+                        "tag": "Leo Woodall",
+                        "thumb": "https://metadata-static.plex.tv/1/people/1cefbd26a70221d8fab78e59d4be0373.jpg",
+                        "role": "Niki White",
+                        "key": "/library/people/5f3fc73086422500427afd67",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5e165650a71f54003dbb93de",
+                        "order": 2,
+                        "slug": "havana-rose-liu",
+                        "tag": "Havana Rose Liu",
+                        "thumb": "https://metadata-static.plex.tv/5/people/5e17f58352da3bd2f7d21bf48282df35.jpg",
+                        "role": "Ruthie Waymon",
+                        "key": "/library/people/5e165650a71f54003dbb93de",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768265af944001f1f66a3",
+                        "order": 3,
+                        "slug": "dustin-hoffman",
+                        "tag": "Dustin Hoffman",
+                        "thumb": "https://metadata-static.plex.tv/1/people/14a8279e948df050d05b7857829690e5.jpg",
+                        "role": "Harry Horowitz",
+                        "key": "/library/people/5d7768265af944001f1f66a3",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768be431c830024c15092",
+                        "order": 4,
+                        "slug": "lior-raz",
+                        "tag": "Lior Raz",
+                        "thumb": "https://metadata-static.plex.tv/9/people/99d019e90f2b39a7a8982e0856be4543.jpg",
+                        "role": "Uri",
+                        "key": "/library/people/5d7768be431c830024c15092",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77682e151a60001f24c578",
+                        "order": 5,
+                        "slug": "tovah-feldshuh",
+                        "tag": "Tovah Feldshuh",
+                        "thumb": "https://metadata-static.plex.tv/2/people/257a4b7b0bf5b25dc52419840379d44d.jpg",
+                        "role": "Marla Horowitz",
+                        "key": "/library/people/5d77682e151a60001f24c578",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776825961905001eb90abb",
+                        "order": 6,
+                        "slug": "jean-reno",
+                        "tag": "Jean Reno",
+                        "thumb": "https://metadata-static.plex.tv/c/people/cacb2178c7d146042b6b2597288b8ffb.jpg",
+                        "role": "Marius Maissner",
+                        "key": "/library/people/5d776825961905001eb90abb",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776c2e7a53e9001e73bf02",
+                        "order": 7,
+                        "slug": "jonnie-park",
+                        "tag": "Jonnie Park",
+                        "thumb": "https://metadata-static.plex.tv/6/people/63139e78baf73420f086897223291f69.jpg",
+                        "role": "Sung",
+                        "key": "/library/people/5d776c2e7a53e9001e73bf02",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776c2e7a53e9001e73bf03",
+                        "order": 8,
+                        "slug": "rek-lee",
+                        "tag": "Rek Lee",
+                        "thumb": "https://metadata-static.plex.tv/7/people/7603978223fc044588e42ee959bc04fa.jpg",
+                        "role": "Jinwoo",
+                        "key": "/library/people/5d776c2e7a53e9001e73bf03",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77684b7e9a3c0020c702af",
+                        "order": 9,
+                        "slug": "jean-yoon",
+                        "tag": "Jean Yoon",
+                        "thumb": "https://metadata-static.plex.tv/4/people/41784b2404b507b9adab23b30956a4fb.jpg",
+                        "role": "Dr. Madeline Richard",
+                        "key": "/library/people/5d77684b7e9a3c0020c702af",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77683b8a7581001f12e471",
+                        "order": 10,
+                        "slug": "c-s-lee",
+                        "tag": "C.S. Lee",
+                        "thumb": "https://metadata-static.plex.tv/7/people/703a5b8b46715d181d0e48420d57805d.jpg",
+                        "role": "Yong",
+                        "key": "/library/people/5d77683b8a7581001f12e471",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776c477a53e9001e73f157",
+                        "order": 11,
+                        "slug": "gil-cohen",
+                        "tag": "Gil Cohen",
+                        "thumb": "https://metadata-static.plex.tv/e/people/e4c6dcebc0014b11156a94f178a67630.jpg",
+                        "role": "Yoni",
+                        "key": "/library/people/5d776c477a53e9001e73f157",
+                        "type": "person"
+                    },
+                    {
+                        "id": "676aa32a3e879430ad4f4792",
+                        "order": 12,
+                        "slug": "nissan-sakira-1",
+                        "tag": "Nissan Sakira",
+                        "thumb": "https://metadata-static.plex.tv/e/people/e9982c59bdf84eb76d6e6a887190f0bb.jpg",
+                        "role": "Benny",
+                        "key": "/library/people/676aa32a3e879430ad4f4792",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77683c7228e5001f1dfc34",
+                        "order": 13,
+                        "slug": "herbie-hancock",
+                        "tag": "Herbie Hancock",
+                        "thumb": "https://metadata-static.plex.tv/d/people/d5fd0719bf02272131010d88c783aa65.jpg",
+                        "role": "Herbie Hancock",
+                        "key": "/library/people/5d77683c7228e5001f1dfc34",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7770906afb3d002061d12b",
+                        "order": 14,
+                        "slug": "ellyn-jameson-1",
+                        "tag": "Ellyn Jameson",
+                        "thumb": "https://metadata-static.plex.tv/3/people/3037f1afd61690eeb1e0d27b19389468.jpg",
+                        "role": "Ellyn",
+                        "key": "/library/people/5d7770906afb3d002061d12b",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77683561141d001fb15846",
+                        "order": 15,
+                        "slug": "david-reale",
+                        "tag": "David Reale",
+                        "thumb": "https://metadata-static.plex.tv/1/people/1b7fc70aeab99418c7fe10b2b156db43.jpg",
+                        "role": "Travis Conway",
+                        "key": "/library/people/5d77683561141d001fb15846",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768515af944001f1ff0fd",
+                        "order": 16,
+                        "slug": "earl-mclean-jr",
+                        "tag": "Earl McLean Jr.",
+                        "role": "Mr. Douglas",
+                        "key": "/library/people/5d7768515af944001f1ff0fd",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776a2c7a53e9001e6fc4e0",
+                        "order": 17,
+                        "slug": "nicola-correia-damude",
+                        "tag": "Nicola Correia Damude",
+                        "thumb": "https://metadata-static.plex.tv/9/people/92bb2da5870a9799e9d377447e3c135e.jpg",
+                        "role": "Brownstone Homeowner",
+                        "key": "/library/people/5d776a2c7a53e9001e6fc4e0",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77685685719b001f3a979c",
+                        "order": 18,
+                        "slug": "alisen-richmond-peck",
+                        "tag": "Alisen Richmond-Peck",
+                        "thumb": "https://metadata-static.plex.tv/d/people/d328112645ec5023942f7c5db849cf74.jpg",
+                        "role": "Mansion Homeowner",
+                        "key": "/library/people/5d77685685719b001f3a979c",
+                        "type": "person"
+                    },
+                    {
+                        "id": "6a197fea6d13d64301f3e253",
+                        "order": 19,
+                        "slug": "amy-lee-94",
+                        "tag": "Amy Lee",
+                        "thumb": "https://metadata-static.plex.tv/3/people/379e180d24d5dfc67e0445fbd456a0fc.jpg",
+                        "role": "Event Planner",
+                        "key": "/library/people/6a197fea6d13d64301f3e253",
+                        "type": "person"
+                    },
+                    {
+                        "id": "674da85e72a3280015753619",
+                        "order": 20,
+                        "slug": "graham-knox-1",
+                        "tag": "Graham Knox",
+                        "thumb": "https://metadata-static.plex.tv/8/people/8dde4f95965f92edfcd129b3c5330a6b.jpg",
+                        "role": "Security Guard",
+                        "key": "/library/people/674da85e72a3280015753619",
+                        "type": "person"
+                    },
+                    {
+                        "id": "685da7ec80e64c6bb885b243",
+                        "order": 21,
+                        "slug": "alexandra-verma-1",
+                        "tag": "Alexandra Verma",
+                        "thumb": "https://image.tmdb.org/t/p/original/m5apOaiWpImoIX33hndPxKpeoCP.jpg",
+                        "role": "Cashier",
+                        "key": "/library/people/685da7ec80e64c6bb885b243",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f401ac1bf3e560040b80774",
+                        "order": 22,
+                        "slug": "abanoub-andraous",
+                        "tag": "Abanoub Andraous",
+                        "thumb": "https://metadata-static.plex.tv/8/people/8e86b268ee6063da62731c939dfd4cf9.jpg",
+                        "role": "Nurse",
+                        "key": "/library/people/5f401ac1bf3e560040b80774",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776bc296b655001fe1aec3",
+                        "order": 23,
+                        "slug": "ty-kostyk",
+                        "tag": "Ty Kostyk",
+                        "thumb": "https://metadata-static.plex.tv/people/5d776bc296b655001fe1aec3.jpg",
+                        "role": "Orderly",
+                        "key": "/library/people/5d776bc296b655001fe1aec3",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776ee7594b2b001e732320",
+                        "order": 24,
+                        "slug": "dorren-lee",
+                        "tag": "Dorren Lee",
+                        "thumb": "https://metadata-static.plex.tv/6/people/6031834067d1b8d19da5dba5d2a17bdf.jpg",
+                        "role": "Maissner Assistant",
+                        "key": "/library/people/5d776ee7594b2b001e732320",
+                        "type": "person"
+                    }
+                ],
+                "Director": [
+                    {
+                        "id": "5d776f1e23d5a3001f53315e",
+                        "slug": "daniel-roher",
+                        "tag": "Daniel Roher",
+                        "thumb": "https://metadata-static.plex.tv/f/people/f984c31afd99807d1b19dee6520afa08.jpg",
+                        "role": "Director",
+                        "key": "/library/people/5d776f1e23d5a3001f53315e",
+                        "type": "person"
+                    }
+                ],
+                "Producer": [
+                    {
+                        "id": "5d7768253c3c2a001fbcac56",
+                        "slug": "joanne-sellar",
+                        "tag": "JoAnne Sellar",
+                        "thumb": "https://metadata-static.plex.tv/d/people/d8239f4923faf571d7c0cabc75a4db16.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d7768253c3c2a001fbcac56",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77682aa091de001f2e693a",
+                        "slug": "lila-yacoub",
+                        "tag": "Lila Yacoub",
+                        "thumb": "https://metadata-static.plex.tv/6/people/69ee5a00d642c9ebde438226b2eb5763.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d77682aa091de001f2e693a",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776902fb0d55001f51f877",
+                        "slug": "teddy-schwarzman",
+                        "tag": "Teddy Schwarzman",
+                        "thumb": "https://metadata-static.plex.tv/1/people/14821f0f91ec8162eb4677d06ee420a7.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d776902fb0d55001f51f877",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7770e196b655001fea09fb",
+                        "slug": "michael-heimler",
+                        "tag": "Michael Heimler",
+                        "thumb": "https://metadata-static.plex.tv/5/people/590b7e61a87332a6f507e133931a12b0.jpg",
+                        "role": "Producer",
+                        "key": "/library/people/5d7770e196b655001fea09fb",
+                        "type": "person"
+                    }
+                ],
+                "Writer": [
+                    {
+                        "id": "5d77682b8718ba001e312947",
+                        "slug": "robert-ramsey",
+                        "tag": "Robert Ramsey",
+                        "role": "Screenplay",
+                        "key": "/library/people/5d77682b8718ba001e312947",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776f1e23d5a3001f53315e",
+                        "slug": "daniel-roher",
+                        "tag": "Daniel Roher",
+                        "thumb": "https://metadata-static.plex.tv/f/people/f984c31afd99807d1b19dee6520afa08.jpg",
+                        "role": "Screenplay",
+                        "key": "/library/people/5d776f1e23d5a3001f53315e",
+                        "type": "person"
+                    }
+                ],
+                "Studio": [
+                    {
+                        "tag": "Black Bear Pictures"
+                    },
+                    {
+                        "tag": "Elevation Pictures"
+                    },
+                    {
+                        "tag": "English Breakfast Productions"
+                    }
+                ],
+                "Review": [
+                    {
+                        "image": "rottentomatoes://image.review.rotten",
+                        "link": "https://www.bostonglobe.com/2026/05/27/arts/tuner-review-leo-woodall/?p1=StaffPage",
+                        "source": "Boston Globe",
+                        "tag": "Odie Henderson",
+                        "text": "\"Tuner\" executes one audience-pleasing plot device too many, and the end result is infuriating. This is film so chock full of clichés that it plays like a montage of genres."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.aarp.org/entertainment/television/what-to-watch-best-new-movies-shows-streaming.html",
+                        "source": "AARP Movies for Grownups",
+                        "tag": "Thelma Adams",
+                        "text": "Warmhearted, genre-mixing and romantic, Tuner is wonderfully harmonious."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.latimes.com/entertainment-arts/movies/story/2026-05-29/tuner-review-leo-woodall-dustin-hoffman-jean-reno-daniel-roher",
+                        "source": "Tribune News Service",
+                        "tag": "Katie Walsh",
+                        "text": "\"Tuner\" has an old-school quality to it, like a movie from the 1970s. It has a throwback feel yet could easily exist in any era, which makes it so appealing. It's a thrill to watch this kind of original, adult moviemaking that's all too rare these days."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://nypost.com/2026/05/29/entertainment/tuner-review-the-most-unique-nyc-crime-thriller-in-a-long-time/",
+                        "source": "New York Post",
+                        "tag": "Johnny Oleksinski",
+                        "text": "Roher, in his impressive first go at a narrative film, has perfectly paired original storytelling, layered performances and borderline immersive audio. Fine-tuned, if you like."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.sfchronicle.com/entertainment/movies-tv/article/tuner-review-leo-woodall-noir-22268992.php",
+                        "source": "San Francisco Chronicle",
+                        "tag": "G. Allen Johnson",
+                        "text": "Roher, who co-wrote the script with Robert Ramsey, has crafted a classically compelling noir, not just visually but aurally."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.youtube.com/watch?v=jTG6VheTgwo",
+                        "source": "Kermode and Mayo's Take (YouTube)",
+                        "tag": "Mark Kermode",
+                        "text": "The characters are established well enough... that you're interested in them, less so than the crime mechanics of the plot."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://leonardmaltin.com/why-you-should-go-out-to-see-tuner/",
+                        "source": "leonardmaltin.com",
+                        "tag": "Leonard Maltin",
+                        "text": "Grab your favorite moviegoing partner and watch Tuner surrounded bv an audience. This is how all films were meant to be seen, especially ones that tell a gripping story in a way that feels fresh and original."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://crookedmarquee.com/review-tuner/",
+                        "source": "Crooked Marquee",
+                        "tag": "Kimber Myers",
+                        "text": "It's marvelously witty and entertaining as it ping-pongs from a charming comedy to a breathless thriller to a sweet romance to a character-driven drama. There's something for everyone here, while it still remains marvelously specific."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.mercurynews.com/2026/05/28/what-to-watch-tuner-is-a-winner-and-leo-woodall-is-the-key/",
+                        "source": "San Jose Mercury News",
+                        "tag": "Randy Myers",
+                        "text": "Leo Woodall's sensitive, charismatic performance as a soft-spoken piano tuner with an acute sense of hearing elevates Oscar-winning director Daniel Roher's engrossing first narrative feature."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.austinchronicle.com/screens/film-review/tuner-review-all-the-right-notes-at-the-right-time/",
+                        "source": "Austin Chronicle",
+                        "tag": "Richard Whittaker",
+                        "text": "Tuner may not be innovative, nor does it distract the audience with too many twiddly bits. Yet there's a definite delight in hearing the right notes played in the right order."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.houstonchronicle.com/entertainment/movies_tv/article/tuner-leo-woodall-review-22278389.php",
+                        "source": "Houston Chronicle",
+                        "tag": "Cary Darling",
+                        "text": "The latest film from Daniel Roher (\"Navalny,\" \"Blink,\" \"Once Were Brothers\") has the bones of a standard-issue heist movie but with the flesh of an incisive character study."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.hollywoodreporter.com/movies/movie-reviews/tuner-review-leo-woodall-dustin-hoffman-1236479583/",
+                        "source": "The Hollywood Reporter",
+                        "tag": "Stephen Farber",
+                        "text": "An Oscar winner just a few years ago for Navalny, Roher has now crafted an engaging mix of character study and suspense caper."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.rogerebert.com/reviews/tuner-leo-woodall-dustin-hoffman-movie-review-2026",
+                        "source": "RogerEbert.com",
+                        "tag": "Glenn Kenny",
+                        "text": "One wishes the movie's ending were less abrupt for several reasons. The main one, though, is that we'd like to spend more time with these two characters."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.nytimes.com/2026/05/21/movies/tuner-review-harmonies-heists-and-hurt.html",
+                        "source": "New York Times",
+                        "tag": "Brandon Yu",
+                        "text": "That it doesn't feel awkwardly cobbled together but is instead vibrant and breezy is a credit to Woodall's grounded charisma, but also to the chemistry he finds with Liu and Hoffman and to Roher's punchiness as a director."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.thedailybeast.com/obsessed/tuner-oscar-winner-dustin-hoffmans-crime-thriller-is-the-summers-best-surprise/",
+                        "source": "The Daily Beast",
+                        "tag": "Nick Schager",
+                        "text": "As good as crime cinema gets, and one of 2026's biggest surprises-and undisputed highlights."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.slantmagazine.com/film/tuner-review-leo-woodall-dustin-hoffman/",
+                        "source": "Slant Magazine",
+                        "tag": "Chris Barsanti",
+                        "text": "Daniel Roher's modern noir has an appealing cleverness and lightness of touch."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.avclub.com/tuner-review",
+                        "source": "AV Club",
+                        "tag": "Monica Castillo",
+                        "text": "Where Tuner truly shines is in the work of Oscar-winning sound designer Johnnie Burn and the film's sound team as they carefully recreate Niki's world through the film's engrossing soundscape."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.rogerebert.com/festivals/tiff-2025-a-canadian-viewpoint-on-the-toronto-international-film-festival-at-50",
+                        "source": "RogerEbert.com",
+                        "tag": "Jason Gorber",
+                        "text": "Anchored by a quiet yet compelling performance by Leo Woodall, the film gives a lovely late-career showcase to Dustin Hoffman. The mix of genre elements is a delight, and the jazzy score, fast pace, and strong performances make much of the film sing."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.wsj.com/arts-culture/film/telluride-film-festival-2025-review-highlights-at-high-altitude-6111a5c0",
+                        "source": "Wall Street Journal",
+                        "tag": "Kyle Smith",
+                        "text": "Writer-director Daniel Roher's \"Tuner\" confirms that Leo Woodall is one of our most charismatic young stars."
+                    },
+                    {
+                        "image": "rottentomatoes://image.review.fresh",
+                        "link": "https://www.rogerebert.com/festivals/tiff-2025-the-christophers-sons-dead-mans-wire-tuner",
+                        "source": "RogerEbert.com",
+                        "tag": "Brian Tallerico",
+                        "text": "It helps to have ace editing from Greg O'Bryant, work that gives \"Tuner\" its metronomic pace, keeping us connected to the rhythm of the piece enough to ignore its familiarity in the name of well-done entertainment."
+                    }
+                ]
+            }
+        ]
+    }
+}

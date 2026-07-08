@@ -1,0 +1,453 @@
+{
+    "MediaContainer": {
+        "librarySectionID": "home",
+        "librarySectionTitle": "Discover",
+        "offset": 0,
+        "totalSize": 1,
+        "identifier": "tv.plex.provider.discover",
+        "size": 1,
+        "Metadata": [
+            {
+                "guid": "plex://episode/69e8bdcec4220cdd0ccf73ef",
+                "key": "/library/metadata/69e8bdcec4220cdd0ccf73ef",
+                "ratingKey": "69e8bdcec4220cdd0ccf73ef",
+                "summary": "New mayor Juliette can't remember anything from her time outside—or her past.",
+                "type": "episode",
+                "addedAt": 1782950400,
+                "audienceRating": 7.3,
+                "audienceRatingImage": "imdb://image.rating",
+                "contentRating": "TV-MA",
+                "duration": 3120000,
+                "grandparentArt": "https://image.tmdb.org/t/p/original/uTWhbLc7Bj4qNSdW3ZvZKL8cOHv.jpg",
+                "grandparentGuid": "plex://show/61b180686bfb4feb48515e07",
+                "grandparentKey": "/library/metadata/61b180686bfb4feb48515e07",
+                "grandparentRatingKey": "61b180686bfb4feb48515e07",
+                "grandparentSlug": "silo",
+                "grandparentThumb": "https://image.tmdb.org/t/p/original/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
+                "grandparentTitle": "Silo",
+                "grandparentType": "show",
+                "imdbRatingCount": 1527,
+                "index": 1,
+                "originallyAvailableAt": "2026-07-02",
+                "parentArt": "https://metadata-static.plex.tv/0/gracenote/0cf6cf362735583e83179d55580e4a2e.jpg",
+                "parentGuid": "plex://season/67efcba99a15c0c36de10547",
+                "parentIndex": 3,
+                "parentKey": "/library/metadata/67efcba99a15c0c36de10547",
+                "parentRatingKey": "67efcba99a15c0c36de10547",
+                "parentThumb": "https://image.tmdb.org/t/p/original/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
+                "parentTitle": "Season 3",
+                "parentType": "season",
+                "publicPagesURL": "https://watch.plex.tv/show/silo/season/3/episode/1",
+                "thumb": "https://image.tmdb.org/t/p/original/nIvrv95n7gukebcCEUeZJDy9iEp.jpg",
+                "title": "Who Are You?",
+                "userState": false,
+                "year": 2026,
+                "Image": [
+                    {
+                        "alt": "Who Are You?",
+                        "type": "background",
+                        "url": "https://image.tmdb.org/t/p/original/uTWhbLc7Bj4qNSdW3ZvZKL8cOHv.jpg"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "backgroundSquare",
+                        "url": "https://metadata-static.plex.tv/5/gracenote/56d202d5ba241f5599db81b5a66b2f32.jpg"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "banner",
+                        "url": "https://artworks.thetvdb.com/banners/v4/series/403245/banners/6456bfdace725.jpg"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "clearLogo",
+                        "url": "https://metadata-static.plex.tv/c/683a142553/cd40ead2176478231a8619755802a11a.png"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "clearLogoWide",
+                        "url": "https://metadata-static.plex.tv/c/683a142553/cd40ead2176478231a8619755802a11a.png"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "coverArt",
+                        "url": "https://metadata-static.plex.tv/2/gracenote/218284a77bb537dac81285925f909ae0.jpg"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "coverPoster",
+                        "url": "https://image.tmdb.org/t/p/original/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "coverSquare",
+                        "url": "https://metadata-static.plex.tv/7/gracenote/718850724c5c81baec81e54f0f3fd6f4.jpg"
+                    },
+                    {
+                        "alt": "Who Are You?",
+                        "type": "snapshot",
+                        "url": "https://image.tmdb.org/t/p/original/nIvrv95n7gukebcCEUeZJDy9iEp.jpg"
+                    }
+                ],
+                "Guid": [
+                    {
+                        "id": "imdb://tt35047389"
+                    },
+                    {
+                        "id": "tmdb://7173957"
+                    },
+                    {
+                        "id": "tvdb://11751879"
+                    }
+                ],
+                "Rating": [
+                    {
+                        "image": "imdb://image.rating",
+                        "type": "audience",
+                        "value": 7.3
+                    },
+                    {
+                        "image": "themoviedb://image.rating",
+                        "type": "audience",
+                        "value": 5.679
+                    }
+                ],
+                "Role": [
+                    {
+                        "id": "5d77689d96b655001fdbcf43",
+                        "order": 1,
+                        "slug": "rebecca-ferguson",
+                        "tag": "Rebecca Ferguson",
+                        "thumb": "https://metadata-static.plex.tv/4/people/4eec13930ae51fcab9b4369e74bdf10d.jpg",
+                        "role": "Juliette Nichols",
+                        "key": "/library/people/5d77689d96b655001fdbcf43",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768258718ba001e31192c",
+                        "order": 2,
+                        "slug": "common",
+                        "tag": "Common",
+                        "thumb": "https://metadata-static.plex.tv/b/people/b1a1eb839e6d20cdc7b0172352185212.jpg",
+                        "role": "Robert Sims",
+                        "key": "/library/people/5d7768258718ba001e31192c",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7769cfad5437001f7683e6",
+                        "order": 3,
+                        "slug": "chinaza-uche",
+                        "tag": "Chinaza Uche",
+                        "thumb": "https://metadata-static.plex.tv/a/people/a5af104e65ab7c25148de4c0c275b65e.jpg",
+                        "role": "Paul Billings",
+                        "key": "/library/people/5d7769cfad5437001f7683e6",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768af374a5b001fecd21d",
+                        "order": 4,
+                        "slug": "ashley-zukerman",
+                        "tag": "Ashley Zukerman",
+                        "thumb": "https://metadata-static.plex.tv/2/people/2b4c1937e04c1256811b25093bf76e8c.jpg",
+                        "role": "Daniel Keene",
+                        "key": "/library/people/5d7768af374a5b001fecd21d",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776840eb5d26001f1e36a4",
+                        "order": 5,
+                        "slug": "shane-mcrae",
+                        "tag": "Shane McRae",
+                        "thumb": "https://metadata-static.plex.tv/5/people/5f8e2394462b2a845446ea7b1174223c.jpg",
+                        "role": "Knox",
+                        "key": "/library/people/5d776840eb5d26001f1e36a4",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5e1653a3ef1040003f268803",
+                        "order": 6,
+                        "slug": "remmie-milner",
+                        "tag": "Remmie Milner",
+                        "thumb": "https://metadata-static.plex.tv/c/people/cf8c2ac4e7c16054463fcdbadd60dad7.jpg",
+                        "role": "Shirley Campbell",
+                        "key": "/library/people/5e1653a3ef1040003f268803",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5ec421b102f59c003e4f6730",
+                        "order": 7,
+                        "slug": "alexandria-riley",
+                        "tag": "Alexandria Riley",
+                        "thumb": "https://metadata-static.plex.tv/8/people/801f7a4fc143768d914a6279f35c2111.jpg",
+                        "role": "Camille Sims",
+                        "key": "/library/people/5ec421b102f59c003e4f6730",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77682b151a60001f24b8ef",
+                        "order": 8,
+                        "slug": "reed-birney",
+                        "tag": "Reed Birney",
+                        "thumb": "https://metadata-static.plex.tv/3/people/3bf2ec822ee7c2ee6992aba31157b06f.jpg",
+                        "role": "Henry",
+                        "key": "/library/people/5d77682b151a60001f24b8ef",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77682c54f42c001f8c33cf",
+                        "order": 9,
+                        "slug": "laura-innes",
+                        "tag": "Laura Innes",
+                        "thumb": "https://metadata-static.plex.tv/3/people/31f83c805575ffddd17bb06cd49f8171.jpg",
+                        "role": "Senator Thurman",
+                        "key": "/library/people/5d77682c54f42c001f8c33cf",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768b41999bc0020dce84e",
+                        "order": 10,
+                        "slug": "jessica-brown-findlay",
+                        "tag": "Jessica Brown Findlay",
+                        "thumb": "https://metadata-static.plex.tv/c/people/c76dc43d9642868bf9034b130c38d0a2.jpg",
+                        "role": "Charlotte Keene",
+                        "key": "/library/people/5d7768b41999bc0020dce84e",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776b9e96b655001fe17003",
+                        "order": 11,
+                        "slug": "billy-postlethwaite",
+                        "tag": "Billy Postlethwaite",
+                        "thumb": "https://metadata-static.plex.tv/2/people/228c4df0325bd8acb5f643ed93943f15.jpg",
+                        "role": "Hank",
+                        "key": "/library/people/5d776b9e96b655001fe17003",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d77683d103a2d001f569bb6",
+                        "order": 12,
+                        "slug": "morven-christie",
+                        "tag": "Morven Christie",
+                        "thumb": "https://metadata-static.plex.tv/5/people/51078fc68de06de35336acf7c76a3985.jpg",
+                        "role": "Anna",
+                        "key": "/library/people/5d77683d103a2d001f569bb6",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d7768288718ba001e3121c4",
+                        "order": 13,
+                        "slug": "matt-craven",
+                        "tag": "Matt Craven",
+                        "thumb": "https://metadata-static.plex.tv/7/people/77b8fe6ce0d52a21b32cbe4fea1aa12c.jpg",
+                        "role": "Victor",
+                        "key": "/library/people/5d7768288718ba001e3121c4",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776824103a2d001f563ab6",
+                        "order": 14,
+                        "slug": "tim-robbins",
+                        "tag": "Tim Robbins",
+                        "thumb": "https://metadata-static.plex.tv/1/people/1cc3672cb84ca696e47abec24d9af7a6.jpg",
+                        "role": "Bernard Holland",
+                        "key": "/library/people/5d776824103a2d001f563ab6",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776b7051dd69001fe30427",
+                        "order": 15,
+                        "slug": "caitlin-zoz",
+                        "tag": "Caitlin Zoz",
+                        "thumb": "https://metadata-static.plex.tv/0/people/0e9cfe9a26cbe78a8ae0b49c1c098704.jpg",
+                        "role": "Kathleen Billings",
+                        "key": "/library/people/5d776b7051dd69001fe30427",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776824103a2d001f563ae2",
+                        "order": 16,
+                        "slug": "sonita-henry",
+                        "tag": "Sonita Henry",
+                        "thumb": "https://metadata-static.plex.tv/4/people/428fd5d3080180b91146639b83803c0d.jpg",
+                        "role": "Regina Jackson",
+                        "key": "/library/people/5d776824103a2d001f563ae2",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776874eb5d26001f1ec1ac",
+                        "order": 17,
+                        "slug": "akie-kotabe",
+                        "tag": "Akie Kotabe",
+                        "thumb": "https://metadata-static.plex.tv/0/people/07c2c346542d205b368b3b85f8aa8146.jpg",
+                        "role": "Diego",
+                        "key": "/library/people/5d776874eb5d26001f1ec1ac",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f404b96be690b004314e737",
+                        "order": 18,
+                        "slug": "liam-akpan",
+                        "tag": "Liam Akpan",
+                        "role": "Deputy Jerry",
+                        "key": "/library/people/5f404b96be690b004314e737",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776830f59e58002189824d",
+                        "order": 19,
+                        "slug": "ned-dennehy",
+                        "tag": "Ned Dennehy",
+                        "thumb": "https://metadata-static.plex.tv/0/people/0d83ad1606e6d7ed4eca1a0aa345cf3c.jpg",
+                        "role": "Ed Harwood",
+                        "key": "/library/people/5d776830f59e58002189824d",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776d1f7a53e9001e751c9e",
+                        "order": 20,
+                        "slug": "chris-fulton",
+                        "tag": "Chris Fulton",
+                        "thumb": "https://metadata-static.plex.tv/0/people/003e8feff61f1a416a5d57161e2e035a.jpg",
+                        "role": "Mike",
+                        "key": "/library/people/5d776d1f7a53e9001e751c9e",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f3fd2d7cae2c60042e8b339",
+                        "order": 21,
+                        "slug": "florian-clare",
+                        "tag": "Florian Clare",
+                        "thumb": "https://metadata-static.plex.tv/f/people/f0c256229d47c870a142a8604bf61efa.jpg",
+                        "role": "Chris Emerson",
+                        "key": "/library/people/5f3fd2d7cae2c60042e8b339",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5d776df8ad5437001f7e65aa",
+                        "order": 22,
+                        "slug": "jacqueline-berces",
+                        "tag": "Jacqueline Berces",
+                        "thumb": "https://metadata-static.plex.tv/1/people/11e99763007c0bedbef822590811217e.jpg",
+                        "role": "Nurse Amy",
+                        "key": "/library/people/5d776df8ad5437001f7e65aa",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f4018c902101b0040f3d97f",
+                        "order": 23,
+                        "slug": "quelin-sepulveda",
+                        "tag": "Quelin Sepulveda",
+                        "thumb": "https://image.tmdb.org/t/p/original/oNXfeaVbilHgKafs2ovn9XffG3g.jpg",
+                        "role": "Orla Kent",
+                        "key": "/library/people/5f4018c902101b0040f3d97f",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f4013acb8a032003d854c31",
+                        "order": 24,
+                        "slug": "marcello-cruz",
+                        "tag": "Marcello Cruz",
+                        "role": "Juan Alameda",
+                        "key": "/library/people/5f4013acb8a032003d854c31",
+                        "type": "person"
+                    },
+                    {
+                        "id": "60fa78fde5a70f002c24d799",
+                        "order": 25,
+                        "slug": "latoya-harding",
+                        "tag": "LaToya Harding",
+                        "thumb": "https://metadata-static.plex.tv/0/people/09c325f7f491477fbae2284d3f76c719.jpg",
+                        "role": "Deputy Hildy",
+                        "key": "/library/people/60fa78fde5a70f002c24d799",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5ffc6326ecc247002c9bfc7a",
+                        "order": 26,
+                        "slug": "micah-abna",
+                        "tag": "Micah Abna",
+                        "role": "News Reporter",
+                        "key": "/library/people/5ffc6326ecc247002c9bfc7a",
+                        "type": "person"
+                    },
+                    {
+                        "id": "642554dcbcc8542d626fcaac",
+                        "order": 27,
+                        "slug": "michael-blight",
+                        "tag": "Michael Blight",
+                        "role": "Prisoner",
+                        "key": "/library/people/642554dcbcc8542d626fcaac",
+                        "type": "person"
+                    },
+                    {
+                        "id": "6a0328402178c55e695caf4d",
+                        "order": 28,
+                        "slug": "oliver-branson-cole",
+                        "tag": "Oliver Branson-Cole",
+                        "role": "Guide",
+                        "key": "/library/people/6a0328402178c55e695caf4d",
+                        "type": "person"
+                    },
+                    {
+                        "id": "627d6a216c5bedcae24a9e69",
+                        "order": 29,
+                        "slug": "carlos-damasceno",
+                        "tag": "Carlos Damasceno",
+                        "role": "Deputy",
+                        "key": "/library/people/627d6a216c5bedcae24a9e69",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5dd2d0204f6a0f0022d975eb",
+                        "order": 30,
+                        "slug": "anita-moore",
+                        "tag": "Anita Moore",
+                        "role": "DC Tourist",
+                        "key": "/library/people/5dd2d0204f6a0f0022d975eb",
+                        "type": "person"
+                    }
+                ],
+                "Director": [
+                    {
+                        "id": "5d77685cf59e58002189c5bc",
+                        "slug": "michael-dinner",
+                        "tag": "Michael Dinner",
+                        "thumb": "https://metadata-static.plex.tv/b/people/bf3953ff96d4fe1b8e0637dd5440f05e.jpg",
+                        "role": "Director",
+                        "key": "/library/people/5d77685cf59e58002189c5bc",
+                        "type": "person"
+                    }
+                ],
+                "Producer": [
+                    {
+                        "id": "5f400b3652f20000414ee523",
+                        "slug": "daniel-rauchwerger",
+                        "tag": "Daniel Rauchwerger",
+                        "role": "Producer",
+                        "key": "/library/people/5f400b3652f20000414ee523",
+                        "type": "person"
+                    },
+                    {
+                        "id": "5f4001a404a86500409c54a3",
+                        "slug": "jeffery-wang",
+                        "tag": "Jeffery Wang",
+                        "role": "Producer",
+                        "key": "/library/people/5f4001a404a86500409c54a3",
+                        "type": "person"
+                    }
+                ],
+                "Writer": [
+                    {
+                        "id": "5d77682a999c64001ec2d228",
+                        "slug": "graham-yost",
+                        "tag": "Graham Yost",
+                        "thumb": "https://metadata-static.plex.tv/a/people/a5adadb4f8914f28a01b6c001e086cb5.jpg",
+                        "role": "Writer",
+                        "key": "/library/people/5d77682a999c64001ec2d228",
+                        "type": "person"
+                    }
+                ]
+            }
+        ]
+    }
+}

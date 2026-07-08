@@ -1,0 +1,1648 @@
+{
+    "data": {
+        "user": {
+            "watchHistory": {
+                "nodes": [
+                    {
+                        "metadataItem": {
+                            "id": "66d3f92a96f3a722ecbd8f01",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/8/gracenote/8bdd0a5f1ad3e57306931a69c7a6822f.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/b/gracenote/b25bc713dd845aa78ba654a742de502d.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/b/gracenote/b25bc713dd845aa78ba654a742de502d.jpg",
+                                "art": "https://metadata-static.plex.tv/4/gracenote/4fb0b8588f77b485286682fbab60bfe1.jpg"
+                            },
+                            "title": "Tuner",
+                            "key": "/library/metadata/66d3f92a96f3a722ecbd8f01",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/tuner-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-05-21T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-05-21",
+                            "childCount": null
+                        },
+                        "date": "2026-07-05T18:49:18.000Z",
+                        "id": "cdb84a5d-5e2b-4b65-a884-456dfa30f01c"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "65c7036a2612c4da83e3e7f3",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/5/gracenote/5c3057c29df2396ba062bc8fd5b38e1b.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/9/gracenote/901e737382f3b544e96cdb2cd65ee747.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/9/gracenote/901e737382f3b544e96cdb2cd65ee747.jpg",
+                                "art": "https://metadata-static.plex.tv/f/gracenote/f5401bb942769a736887a43bca56fff5.jpg"
+                            },
+                            "title": "Fuze",
+                            "key": "/library/metadata/65c7036a2612c4da83e3e7f3",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/fuze-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-04-03T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-04-03",
+                            "childCount": null
+                        },
+                        "date": "2026-07-05T09:17:49.000Z",
+                        "id": "4455cdbb-55fa-43be-90ad-e61621bf0464"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5e165a6310faa5004010238c",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/f/gracenote/fb619819e9945750c87cdaedc8a0b348.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/6/gracenote/6aaf4b00f43b926a811c9cc6c083d6fd.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/6/gracenote/6aaf4b00f43b926a811c9cc6c083d6fd.jpg",
+                                "art": "https://metadata-static.plex.tv/8/gracenote/88105cb60bbbeaafd5f9baeae9f1ee97.jpg"
+                            },
+                            "title": "Michael",
+                            "key": "/library/metadata/5e165a6310faa5004010238c",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/michael-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-04-22T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-04-22",
+                            "childCount": null
+                        },
+                        "date": "2026-07-04T18:09:43.000Z",
+                        "id": "d6de7f0f-36e9-4acd-97d1-ec5e13a6685e"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "666552209e34ea73f7f11b2f",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/d/gracenote/d4593d541801f99745e9c6d87bdb4857.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/6/gracenote/682cd20e03d155749a7b29660c6189d9.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/6/gracenote/682cd20e03d155749a7b29660c6189d9.jpg",
+                                "art": "https://metadata-static.plex.tv/e/gracenote/ea5710080168781aaa6cff3d061ea33d.jpg"
+                            },
+                            "title": "Pressure",
+                            "key": "/library/metadata/666552209e34ea73f7f11b2f",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/pressure-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-05-28T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-05-28",
+                            "childCount": null
+                        },
+                        "date": "2026-07-04T14:56:43.000Z",
+                        "id": "f464da9a-1112-4484-8564-9253c548a823"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6647e2f84b86fca9234133d9",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/e/gracenote/efc1ce8b99acdd9154e8f6bf4fa0bc75.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/1/gracenote/1dfb161347910524120b4affdf8000c5.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/1/gracenote/1dfb161347910524120b4affdf8000c5.jpg",
+                                "art": "https://metadata-static.plex.tv/e/gracenote/e828aa5ac5add3fcb64f063a19899abe.jpg"
+                            },
+                            "title": "The Wizard of the Kremlin",
+                            "key": "/library/metadata/6647e2f84b86fca9234133d9",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/the-wizard-of-the-kremlin",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-01-21T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-01-21",
+                            "childCount": null
+                        },
+                        "date": "2026-07-04T09:25:50.000Z",
+                        "id": "b9d132a6-b635-4c86-9999-e58ec7a50438"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "69e8bdcec4220cdd0ccf73ef",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/nIvrv95n7gukebcCEUeZJDy9iEp.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/nIvrv95n7gukebcCEUeZJDy9iEp.jpg",
+                                "art": null
+                            },
+                            "title": "Who Are You?",
+                            "key": "/library/metadata/69e8bdcec4220cdd0ccf73ef",
+                            "type": "EPISODE",
+                            "index": 1,
+                            "publicPagesURL": "https://watch.plex.tv/show/silo/season/3/episode/1",
+                            "parent": {
+                                "index": 3,
+                                "title": "Season 3",
+                                "publishedAt": "2026-07-02T00:00:00.000Z",
+                                "key": "/library/metadata/67efcba99a15c0c36de10547",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/0/gracenote/0cf6cf362735583e83179d55580e4a2e.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
+                                    "art": "https://metadata-static.plex.tv/0/gracenote/0cf6cf362735583e83179d55580e4a2e.jpg"
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Silo",
+                                "publishedAt": "2023-05-05T00:00:00.000Z",
+                                "key": "/library/metadata/61b180686bfb4feb48515e07",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/2/gracenote/218284a77bb537dac81285925f909ae0.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/uTWhbLc7Bj4qNSdW3ZvZKL8cOHv.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-07-02T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-07-02",
+                            "childCount": null
+                        },
+                        "date": "2026-07-03T14:20:26.000Z",
+                        "id": "2f7c99a2-b5ce-4b4b-a054-a76aa4aa974f"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a36c4d3d8a8f359e474fe37",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/5uEyJSH9oY0Kq1iiUT8O2fDUsrv.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/5uEyJSH9oY0Kq1iiUT8O2fDUsrv.jpg",
+                                "art": null
+                            },
+                            "title": "6. rész",
+                            "key": "/library/metadata/6a36c4d3d8a8f359e474fe37",
+                            "type": "EPISODE",
+                            "index": 6,
+                            "publicPagesURL": "https://watch.plex.tv/show/birodalom/season/1/episode/6",
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5259658460db837ac9d",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": null,
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "art": null
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-07-02T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-07-02",
+                            "childCount": null
+                        },
+                        "date": "2026-07-02T10:08:05.000Z",
+                        "id": "58eaa483-f6e5-4a81-859e-3ed0dc53ee47"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6856893830a4aaafd5c4291d",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/2/gracenote/2b1af6b118148a9dbcea232f99f92852.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/c/gracenote/cb095e3f4b00009e43bf06bd9cca7105.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/c/gracenote/cb095e3f4b00009e43bf06bd9cca7105.jpg",
+                                "art": "https://metadata-static.plex.tv/e/gracenote/e960c3f19c83a8301f6e688a5473616d.jpg"
+                            },
+                            "title": "Obsession",
+                            "key": "/library/metadata/6856893830a4aaafd5c4291d",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/obsession-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-05-13T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-05-13",
+                            "childCount": null
+                        },
+                        "date": "2026-06-30T18:42:25.000Z",
+                        "id": "886bc913-de4f-4e7e-957f-239ad789fc77"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "63e28b6d774d2d504b6ff241",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/c/gracenote/cb11d960d9a094d2de0f7bced3028ab9.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/7/gracenote/791d18dc9e9959df411115ddfdfd82cf.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/7/gracenote/791d18dc9e9959df411115ddfdfd82cf.jpg",
+                                "art": "https://metadata-static.plex.tv/8/gracenote/8b934371a06a28727ca169d28e146228.jpg"
+                            },
+                            "title": "Backrooms",
+                            "key": "/library/metadata/63e28b6d774d2d504b6ff241",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/backrooms-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-05-27T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-05-27",
+                            "childCount": null
+                        },
+                        "date": "2026-06-28T10:32:48.000Z",
+                        "id": "3c50a107-0eeb-4bfe-9822-2ef92a366966"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "65f5fd83e5a4d2133c1f760f",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/5/plex/5339cefa-a604-4bcc-9c23-7ec331ccb48f.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/d/plex/d3fae499-c10f-4b8e-872f-949c1dc6f5da.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/d/plex/d3fae499-c10f-4b8e-872f-949c1dc6f5da.jpg",
+                                "art": "https://metadata-static.plex.tv/5/plex/5339cefa-a604-4bcc-9c23-7ec331ccb48f.jpg"
+                            },
+                            "title": "They Will Kill You",
+                            "key": "/library/metadata/65f5fd83e5a4d2133c1f760f",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/they-will-kill-you",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-03-25T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-03-25",
+                            "childCount": null
+                        },
+                        "date": "2026-06-26T19:55:13.000Z",
+                        "id": "70634241-6c9a-457b-8538-c7b68a3fcbca"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a36c4d4d8a8f359e474fe3f",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/qo8FRglRX1VS97hxQMZjZ9skARF.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/qo8FRglRX1VS97hxQMZjZ9skARF.jpg",
+                                "art": null
+                            },
+                            "title": "5. rész",
+                            "key": "/library/metadata/6a36c4d4d8a8f359e474fe3f",
+                            "type": "EPISODE",
+                            "index": 5,
+                            "publicPagesURL": "https://watch.plex.tv/show/birodalom/season/1/episode/5",
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5259658460db837ac9d",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": null,
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "art": null
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-06-25T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-25",
+                            "childCount": null
+                        },
+                        "date": "2026-06-26T08:08:55.000Z",
+                        "id": "13f8e759-73d2-473a-9f10-0ef069aae32f"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d776d1bad5437001f7cd684",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/e/gracenote/e406091a1d3d5af65c2507ee69098022.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/4/gracenote/4e5679ed7bedb32878c0790e0417f14a.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/4/gracenote/4e5679ed7bedb32878c0790e0417f14a.jpg",
+                                "art": "https://metadata-static.plex.tv/c/gracenote/cf0dd78c698781f207f811f66b7ea083.jpg"
+                            },
+                            "title": "Masters of the Universe",
+                            "key": "/library/metadata/5d776d1bad5437001f7cd684",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/masters-of-the-universe",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-06-03T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-03",
+                            "childCount": null
+                        },
+                        "date": "2026-06-25T20:09:18.000Z",
+                        "id": "6379d1c0-9805-4ee0-9aa0-d4716efeb769"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a2a9408793c8228d03d05e4",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://artworks.thetvdb.com/banners/v4/episode/11839420/screencap/6a48c6b263f58.jpg",
+                                "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11839420/screencap/6a48c6b263f58.jpg",
+                                "art": null
+                            },
+                            "title": "5. rész",
+                            "key": "/library/metadata/6a2a9408793c8228d03d05e4",
+                            "type": "EPISODE",
+                            "index": 5,
+                            "publicPagesURL": null,
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/6a215c003e9af367c74b01cf",
+                                "type": "SEASON",
+                                "images": null
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-06-25T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-25",
+                            "childCount": null
+                        },
+                        "date": "2026-06-25T14:48:19.000Z",
+                        "id": "14d2da08-ad3f-468c-b423-edffd773a038"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "65b41a7eb5cab988940e14b1",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/5/gracenote/54c72dd52199e7b9ef42db00bf77742c.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/f/gracenote/f83b165eb5c2de5470a37e09d1b08a48.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/f/gracenote/f83b165eb5c2de5470a37e09d1b08a48.jpg",
+                                "art": "https://metadata-static.plex.tv/8/gracenote/8cc37786354fa264b76af96d13e1553e.jpg"
+                            },
+                            "title": "Mercy",
+                            "key": "/library/metadata/65b41a7eb5cab988940e14b1",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/mercy-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-01-21T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-01-21",
+                            "childCount": null
+                        },
+                        "date": "2026-06-20T18:37:25.000Z",
+                        "id": "7b9eb04a-86fe-449d-93f7-85a16ac573e2"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a2a9408793c8228d03d05e3",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://artworks.thetvdb.com/banners/v4/episode/11839419/screencap/6a48c683c7f5d.jpg",
+                                "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11839419/screencap/6a48c683c7f5d.jpg",
+                                "art": null
+                            },
+                            "title": "4. rész",
+                            "key": "/library/metadata/6a2a9408793c8228d03d05e3",
+                            "type": "EPISODE",
+                            "index": 4,
+                            "publicPagesURL": null,
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/6a215c003e9af367c74b01cf",
+                                "type": "SEASON",
+                                "images": null
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-06-18T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-18",
+                            "childCount": null
+                        },
+                        "date": "2026-06-18T12:39:29.000Z",
+                        "id": "dcaa9c0b-1a74-449f-9de7-78c530f59ce2"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a357a42137ea019d7ac2a69",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/2dJOQEk6vBIMcBWUokyronuMV1Z.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/2dJOQEk6vBIMcBWUokyronuMV1Z.jpg",
+                                "art": null
+                            },
+                            "title": "4. rész",
+                            "key": "/library/metadata/6a357a42137ea019d7ac2a69",
+                            "type": "EPISODE",
+                            "index": 4,
+                            "publicPagesURL": "https://watch.plex.tv/show/birodalom/season/1/episode/4",
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5259658460db837ac9d",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": null,
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "art": null
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-06-18T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-18",
+                            "childCount": null
+                        },
+                        "date": "2026-06-18T12:39:29.000Z",
+                        "id": "c11960b0-207f-45dc-971c-3dfe85064209"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "61f330850ecd2260deb80a5e",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/d/gracenote/dd4981e394aa3885beaa7148afc7fcf8.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/f/gracenote/f9b793633d36a8fd21b0948ea35ef320.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/f/gracenote/f9b793633d36a8fd21b0948ea35ef320.jpg",
+                                "art": "https://metadata-static.plex.tv/b/gracenote/bff4f9d9f1c15efecb20588ded39e571.jpg"
+                            },
+                            "title": "Mortal Kombat II",
+                            "key": "/library/metadata/61f330850ecd2260deb80a5e",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/mortal-kombat-ii",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-05-06T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-05-06",
+                            "childCount": null
+                        },
+                        "date": "2026-06-16T19:46:15.000Z",
+                        "id": "5359e545-f3dc-485b-9570-e7f9108a753e"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6456bd77fc0430a14eb16a44",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/f/gracenote/f480b0fb523d110e0b3de32d350968c1.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/8/gracenote/896cd90edbb04bae6fc66bf158cc8d5c.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/8/gracenote/896cd90edbb04bae6fc66bf158cc8d5c.jpg",
+                                "art": "https://metadata-static.plex.tv/a/gracenote/a43600ead81744c6c34596e1695c0609.jpg"
+                            },
+                            "title": "In the Grey",
+                            "key": "/library/metadata/6456bd77fc0430a14eb16a44",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/in-the-grey-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-04-10T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-04-10",
+                            "childCount": null
+                        },
+                        "date": "2026-06-12T19:05:44.000Z",
+                        "id": "9f102019-0f28-431f-b153-c814e3782b7a"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a2ad8dbe54071c9d5b93ca5",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/ih3PxrcWaLl4LljA3WadPusQW0W.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/ih3PxrcWaLl4LljA3WadPusQW0W.jpg",
+                                "art": null
+                            },
+                            "title": "3. rész",
+                            "key": "/library/metadata/6a2ad8dbe54071c9d5b93ca5",
+                            "type": "EPISODE",
+                            "index": 3,
+                            "publicPagesURL": "https://watch.plex.tv/show/birodalom/season/1/episode/3",
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5259658460db837ac9d",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": null,
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "art": null
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-06-11T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-11",
+                            "childCount": null
+                        },
+                        "date": "2026-06-11T11:53:51.000Z",
+                        "id": "332fa40b-48d5-4b4c-8360-8095b3bd8ae8"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a2a9408793c8228d03d05e2",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://artworks.thetvdb.com/banners/v4/episode/11839405/screencap/6a48c60e48c2d.jpg",
+                                "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11839405/screencap/6a48c60e48c2d.jpg",
+                                "art": null
+                            },
+                            "title": "3. rész",
+                            "key": "/library/metadata/6a2a9408793c8228d03d05e2",
+                            "type": "EPISODE",
+                            "index": 3,
+                            "publicPagesURL": null,
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/6a215c003e9af367c74b01cf",
+                                "type": "SEASON",
+                                "images": null
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-06-11T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-11",
+                            "childCount": null
+                        },
+                        "date": "2026-06-11T11:53:51.000Z",
+                        "id": "1158af2f-c70f-46da-9a44-ca8b0be2d34c"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6a2588429bc708199f5004b2",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/zyGrMzJ0fEkPJ0KPHwCuDyzYaZO.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/zyGrMzJ0fEkPJ0KPHwCuDyzYaZO.jpg",
+                                "art": null
+                            },
+                            "title": "2. rész",
+                            "key": "/library/metadata/6a2588429bc708199f5004b2",
+                            "type": "EPISODE",
+                            "index": 2,
+                            "publicPagesURL": "https://watch.plex.tv/show/birodalom/season/1/episode/2",
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5259658460db837ac9d",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": null,
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "art": null
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-06-04T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-06-04",
+                            "childCount": null
+                        },
+                        "date": "2026-06-04T11:39:48.000Z",
+                        "id": "fed8f0d2-fa78-4185-ad86-8f2c252fd14d"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "69bab5259658460db837aca7",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/gWZF32ri4gtvPZxaqePBKEIJ5EB.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/gWZF32ri4gtvPZxaqePBKEIJ5EB.jpg",
+                                "art": null
+                            },
+                            "title": "1. rész",
+                            "key": "/library/metadata/69bab5259658460db837aca7",
+                            "type": "EPISODE",
+                            "index": 1,
+                            "publicPagesURL": "https://watch.plex.tv/show/birodalom/season/1/episode/1",
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5259658460db837ac9d",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": null,
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/fKMQ1uKlKfiEuVAfX5saVl4E53O.jpg",
+                                    "art": null
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Birodalom",
+                                "publishedAt": "2026-05-28T00:00:00.000Z",
+                                "key": "/library/metadata/69bab5249658460db837ac86",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/4JpOMuH5J3VJPVnGWgcZntYIT9z.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/h2PPKwJbrTgYHQJoY9fT0qr4MJr.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/jfSA6ZZY5IUoA4sD6Mu0irbPxFu.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-05-28T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-05-28",
+                            "childCount": null
+                        },
+                        "date": "2026-05-29T12:36:32.000Z",
+                        "id": "e56578e7-8849-4a25-a495-d835862c8d46"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "603288d4e0048c002d5ff912",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/a/gracenote/a2bbf2e83ee15dca1405617a6d334ffb.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/e/gracenote/ea882f7a7409ed62bc65f12b095011f8.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/e/gracenote/ea882f7a7409ed62bc65f12b095011f8.jpg",
+                                "art": "https://metadata-static.plex.tv/1/gracenote/1234b3aaa24d93eee5dc19a7f88d70b6.jpg"
+                            },
+                            "title": "Succubus",
+                            "key": "/library/metadata/603288d4e0048c002d5ff912",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/succubus-2024-3",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2024-09-24T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2024,
+                            "originallyAvailableAt": "2024-09-24",
+                            "childCount": null
+                        },
+                        "date": "2026-05-28T18:51:09.000Z",
+                        "id": "f422f4c0-a584-4817-83ac-409679693145"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "673df95d0a12ec6df44cd658",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/0/gracenote/059ad96908c968bb9acb68e8861015fa.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/3/gracenote/32ca507981e2e24d7899088a6e7097d2.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/3/gracenote/32ca507981e2e24d7899088a6e7097d2.jpg",
+                                "art": "https://metadata-static.plex.tv/a/gracenote/a960d48acafc2f9c309a79119df63c61.jpg"
+                            },
+                            "title": "Over Your Dead Body",
+                            "key": "/library/metadata/673df95d0a12ec6df44cd658",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/over-your-dead-body-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-04-24T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-04-24",
+                            "childCount": null
+                        },
+                        "date": "2026-05-27T14:12:19.000Z",
+                        "id": "5d30b80e-b4f7-4ae2-986b-c2a73336da33"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d77688f431c830024c0f237",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/f/gracenote/f6a916a46f4e42b364ff8a4f45e76615.jpg",
+                                "coverPoster": "https://image.tmdb.org/t/p/original/ld19CFIo27t41JXSGZdaPMUGTxh.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/ld19CFIo27t41JXSGZdaPMUGTxh.jpg",
+                                "art": "https://metadata-static.plex.tv/b/gracenote/b4e97d76cf39b51adaa4670fa5d2b699.jpg"
+                            },
+                            "title": "The Man from Nowhere",
+                            "key": "/library/metadata/5d77688f431c830024c0f237",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/the-man-from-nowhere",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2010-08-05T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2010,
+                            "originallyAvailableAt": "2010-08-05",
+                            "childCount": null
+                        },
+                        "date": "2026-05-17T17:14:44.000Z",
+                        "id": "fc58c1ab-d43a-4699-a0d9-4df382e24a9a"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d7768e3594b2b001e6976b0",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/0/gracenote/0857479ac250878f9e7d13691840aaf7.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/2/gracenote/22ddf4214318bf69e2257ae14fca766c.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/2/gracenote/22ddf4214318bf69e2257ae14fca766c.jpg",
+                                "art": "https://metadata-static.plex.tv/3/gracenote/3ea717e230f456c0ea22190efb6cd5ca.jpg"
+                            },
+                            "title": "Movie 43",
+                            "key": "/library/metadata/5d7768e3594b2b001e6976b0",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/movie-43",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2013-01-01T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2013,
+                            "originallyAvailableAt": "2013-01-01",
+                            "childCount": null
+                        },
+                        "date": "2026-05-17T11:53:33.000Z",
+                        "id": "56e93bde-5177-4c27-96b8-d8e896b64476"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "69ea5ca93bb3dd447d160998",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/5HWhYMf3LZGWo2UeTXXlws97kds.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/5HWhYMf3LZGWo2UeTXXlws97kds.jpg",
+                                "art": null
+                            },
+                            "title": "Lie Hard",
+                            "key": "/library/metadata/69ea5ca93bb3dd447d160998",
+                            "type": "EPISODE",
+                            "index": 8,
+                            "publicPagesURL": "https://watch.plex.tv/show/million-dollar-secret-1/season/2/episode/8",
+                            "parent": {
+                                "index": 2,
+                                "title": "Season 2",
+                                "publishedAt": "2026-04-15T00:00:00.000Z",
+                                "key": "/library/metadata/69cbdda0f3f80dc2f2c31b73",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/0/gracenote/0d145eae40be8c1698d86141c2c4afa4.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/4pRrLjwp5h7iXUm9JNsEHqL67XW.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/r63OnehBj6lZhdzvfnoRU9GkNli.jpg",
+                                    "art": "https://metadata-static.plex.tv/0/gracenote/0d145eae40be8c1698d86141c2c4afa4.jpg"
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Million Dollar Secret",
+                                "publishedAt": "2025-03-26T00:00:00.000Z",
+                                "key": "/library/metadata/67bf9cac7d1d138d38b087c7",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/b/gracenote/b7f821af5d6f8aa0098aa286d3cdedd0.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/y0lAZqgaUXOTcsn6hPjiaJSJTnj.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/y0lAZqgaUXOTcsn6hPjiaJSJTnj.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/9EiKPxxL90mXxHsUAIi7V20oa2s.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-04-29T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-04-29",
+                            "childCount": null
+                        },
+                        "date": "2026-04-30T17:43:49.000Z",
+                        "id": "6ce66594-8eb7-468b-aedc-986e9cabd4f4"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "69ea5caa3bb3dd447d16099a",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/85bpLu8DWaToRrMPLhLWEPyEw5D.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/85bpLu8DWaToRrMPLhLWEPyEw5D.jpg",
+                                "art": null
+                            },
+                            "title": "Killer Croquet",
+                            "key": "/library/metadata/69ea5caa3bb3dd447d16099a",
+                            "type": "EPISODE",
+                            "index": 7,
+                            "publicPagesURL": "https://watch.plex.tv/show/million-dollar-secret-1/season/2/episode/7",
+                            "parent": {
+                                "index": 2,
+                                "title": "Season 2",
+                                "publishedAt": "2026-04-15T00:00:00.000Z",
+                                "key": "/library/metadata/69cbdda0f3f80dc2f2c31b73",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/0/gracenote/0d145eae40be8c1698d86141c2c4afa4.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/4pRrLjwp5h7iXUm9JNsEHqL67XW.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/r63OnehBj6lZhdzvfnoRU9GkNli.jpg",
+                                    "art": "https://metadata-static.plex.tv/0/gracenote/0d145eae40be8c1698d86141c2c4afa4.jpg"
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Million Dollar Secret",
+                                "publishedAt": "2025-03-26T00:00:00.000Z",
+                                "key": "/library/metadata/67bf9cac7d1d138d38b087c7",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/b/gracenote/b7f821af5d6f8aa0098aa286d3cdedd0.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/y0lAZqgaUXOTcsn6hPjiaJSJTnj.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/y0lAZqgaUXOTcsn6hPjiaJSJTnj.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/9EiKPxxL90mXxHsUAIi7V20oa2s.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-04-29T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-04-29",
+                            "childCount": null
+                        },
+                        "date": "2026-04-30T16:41:37.000Z",
+                        "id": "58da5bca-ea67-41b7-b31d-d6b3a4eec9c4"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6694fe880e93ae4a502fba52",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/0/gracenote/0bc494b18b11213dabd791d9cdfa03eb.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/b/gracenote/bf01c2181fb4bc7e38a7f17fe03ac176.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/b/gracenote/bf01c2181fb4bc7e38a7f17fe03ac176.jpg",
+                                "art": "https://metadata-static.plex.tv/1/gracenote/1b1091e95440e500b6f53eeffc1605ec.jpg"
+                            },
+                            "title": "Wuthering Heights",
+                            "key": "/library/metadata/6694fe880e93ae4a502fba52",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/wuthering-heights-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-02-11T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-02-11",
+                            "childCount": null
+                        },
+                        "date": "2026-04-23T19:01:22.000Z",
+                        "id": "ccfc8b98-f9f2-4bc1-8254-e96f7186463e"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5f40d5d81ae7100041216ea5",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/0/gracenote/06d9fff9c4a120892ea5abfcfce812f8.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/7/gracenote/7c087a88d10e7df805c212ef58e6a0b1.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/7/gracenote/7c087a88d10e7df805c212ef58e6a0b1.jpg",
+                                "art": "https://metadata-static.plex.tv/d/gracenote/d01e3203c1ae854c2898184963ddbabc.jpg"
+                            },
+                            "title": "Send Help",
+                            "key": "/library/metadata/5f40d5d81ae7100041216ea5",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/send-help-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-01-28T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-01-28",
+                            "childCount": null
+                        },
+                        "date": "2026-04-21T15:26:12.000Z",
+                        "id": "f14bd6ef-d81f-47ee-a35d-25159b72c7b1"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "67154cdbfb5cda66a93ce8c1",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/6/gracenote/69d5891916bf17a29e5b01e87b76f3fa.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/b/gracenote/bb70344dddc80504d496aeb4766a641a.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/b/gracenote/bb70344dddc80504d496aeb4766a641a.jpg",
+                                "art": "https://metadata-static.plex.tv/d/gracenote/def7a3cddf80aa3875d7bd35147262c5.jpg"
+                            },
+                            "title": "Ready or Not 2: Here I Come",
+                            "key": "/library/metadata/67154cdbfb5cda66a93ce8c1",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/ready-or-not-2-here-i-come",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-03-19T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-03-19",
+                            "childCount": null
+                        },
+                        "date": "2026-04-20T19:32:00.000Z",
+                        "id": "e4f07b48-cce9-4043-ab75-f1583e71d484"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5e91843e9bec79003fe50ffb",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/a/plex/ab4a4e0e-798b-42dc-bc10-65219fdc54d7.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/c/plex/cbb2547d-1ce2-4cea-a668-665ce34c4937.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/c/plex/cbb2547d-1ce2-4cea-a668-665ce34c4937.jpg",
+                                "art": "https://metadata-static.plex.tv/b/gracenote/bc2ca7a145a7756068dda2541dbb8e8e.jpg"
+                            },
+                            "title": "Project Hail Mary",
+                            "key": "/library/metadata/5e91843e9bec79003fe50ffb",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/project-hail-mary",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-03-18T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-03-18",
+                            "childCount": null
+                        },
+                        "date": "2026-04-11T17:02:39.000Z",
+                        "id": "3e9a0e41-a7a8-4e94-9722-6aa69bbdc64f"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d776d4696b655001fe44936",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/f/gracenote/f2495f59855b77861079dc15f265603c.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/7/gracenote/76dc476da24632d710660fbc4e32e173.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/7/gracenote/76dc476da24632d710660fbc4e32e173.jpg",
+                                "art": "https://metadata-static.plex.tv/e/gracenote/e16a443e6e2eece8a4ecc36eda0fd0ad.jpg"
+                            },
+                            "title": "How to Make a Killing",
+                            "key": "/library/metadata/5d776d4696b655001fe44936",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/how-to-make-a-killing-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-02-20T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-02-20",
+                            "childCount": null
+                        },
+                        "date": "2026-03-28T19:36:31.000Z",
+                        "id": "0209dd99-5492-4a86-a685-d631efb207ec"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6118d1cc5a55e1002c081b7b",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/b/gracenote/b8636714c6110f024beeda593b3309f9.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/f/gracenote/f62b6df4000490e6c0b4a96fffc8f675.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/f/gracenote/f62b6df4000490e6c0b4a96fffc8f675.jpg",
+                                "art": "https://metadata-static.plex.tv/2/gracenote/2b1f53d88e1325386b508f86e78d92c8.jpg"
+                            },
+                            "title": "Dead Man's Wire",
+                            "key": "/library/metadata/6118d1cc5a55e1002c081b7b",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/dead-mans-wire-2025",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2025-09-02T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2025,
+                            "originallyAvailableAt": "2025-09-02",
+                            "childCount": null
+                        },
+                        "date": "2026-03-17T19:23:03.000Z",
+                        "id": "984c0ed1-098a-4ffe-80d4-e40675afd579"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5f40d5ef86422500429f37cf",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/e/gracenote/e19779c419e72e5b8f8d287b1b3d95bc.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/c/gracenote/cbdc20a3a3fad2ee0cceebd238a8de68.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/c/gracenote/cbdc20a3a3fad2ee0cceebd238a8de68.jpg",
+                                "art": "https://metadata-static.plex.tv/a/gracenote/ab375ed3793be11272cd20ba3e486066.jpg"
+                            },
+                            "title": "The Hill",
+                            "key": "/library/metadata/5f40d5ef86422500429f37cf",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/the-hill-2023",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2023-08-25T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2023,
+                            "originallyAvailableAt": "2023-08-25",
+                            "childCount": null
+                        },
+                        "date": "2026-03-14T20:03:55.000Z",
+                        "id": "3b06de24-09fd-4687-b811-adabc59a34ac"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5eb8f25aa2b0dd0040347ea9",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/2/gracenote/270d501730987cd69a1c7339a2626863.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/7/gracenote/7dcbe9a0844d51360e78db4b9144ee68.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/7/gracenote/7dcbe9a0844d51360e78db4b9144ee68.jpg",
+                                "art": "https://metadata-static.plex.tv/1/gracenote/1ec2e041b39929e6b948b2119d4f7824.jpg"
+                            },
+                            "title": "Cold Storage",
+                            "key": "/library/metadata/5eb8f25aa2b0dd0040347ea9",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/cold-storage-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-01-29T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-01-29",
+                            "childCount": null
+                        },
+                        "date": "2026-03-12T19:27:13.000Z",
+                        "id": "f52225b6-b5ff-4155-b824-44f71bfa2e54"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5e1632d61493cd003f0d906d",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/3/gracenote/349226cc0a75465dc5cf564a5cc7eb3f.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/a/gracenote/aea1d8704cd78914c01750375650f7dd.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/a/gracenote/aea1d8704cd78914c01750375650f7dd.jpg",
+                                "art": "https://metadata-static.plex.tv/1/gracenote/1151e95440e75e846d32028c160b13a3.jpg"
+                            },
+                            "title": "Good Luck, Have Fun, Don't Die",
+                            "key": "/library/metadata/5e1632d61493cd003f0d906d",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/good-luck-have-fun-dont-die",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-02-13T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-02-13",
+                            "childCount": null
+                        },
+                        "date": "2026-03-10T19:24:56.000Z",
+                        "id": "fcba5ea4-2214-405d-8ab1-a1655bafa36b"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d776824961905001eb908dd",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/9/gracenote/9bbb69d3bf058446d8b4ceb977297570.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/4/gracenote/472690e2e71138f7f7c28b3e831437e9.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/4/gracenote/472690e2e71138f7f7c28b3e831437e9.jpg",
+                                "art": "https://metadata-static.plex.tv/7/gracenote/78f6dfb334f281c9920b7b8441889cac.jpg"
+                            },
+                            "title": "Finding Nemo",
+                            "key": "/library/metadata/5d776824961905001eb908dd",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/finding-nemo",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2003-05-30T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2003,
+                            "originallyAvailableAt": "2003-05-30",
+                            "childCount": null
+                        },
+                        "date": "2026-03-10T14:09:16.000Z",
+                        "id": "14d50fef-8280-4558-8dde-885e7dce71f9"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d77698aad5437001f75fe33",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/1/gracenote/1a04f68b9cfe5dc47f76a19b70744d87.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/0/gracenote/088f3402c429cd80b1bbb99838aca1a1.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/0/gracenote/088f3402c429cd80b1bbb99838aca1a1.jpg",
+                                "art": "https://metadata-static.plex.tv/1/gracenote/1b0b8571e28bddb847cfaaa17eb5f3d2.jpg"
+                            },
+                            "title": "Finding Dory",
+                            "key": "/library/metadata/5d77698aad5437001f75fe33",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/finding-dory",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2016-06-15T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2016,
+                            "originallyAvailableAt": "2016-06-15",
+                            "childCount": null
+                        },
+                        "date": "2026-03-10T14:09:13.000Z",
+                        "id": "c55aa49a-2d0b-4cba-8a01-4cb7ac617e89"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "618e27b6646c288531cde0e1",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/3/gracenote/3ccf5367f0e587e18a570b2ac996e183.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/8/gracenote/8006e70aee91bc78d5d5d254616b44b0.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/8/gracenote/8006e70aee91bc78d5d5d254616b44b0.jpg",
+                                "art": "https://metadata-static.plex.tv/3/gracenote/3ccf5367f0e587e18a570b2ac996e183.jpg"
+                            },
+                            "title": "War Machine",
+                            "key": "/library/metadata/618e27b6646c288531cde0e1",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/war-machine-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-02-12T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-02-12",
+                            "childCount": null
+                        },
+                        "date": "2026-03-10T14:05:40.000Z",
+                        "id": "2344f292-6116-4837-987a-07d831680c95"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "698a5570fd42157a8f35197a",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://artworks.thetvdb.com/banners/v4/episode/11595898/screencap/698d14156bcdd.jpg",
+                                "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11595898/screencap/698d14156bcdd.jpg",
+                                "art": null
+                            },
+                            "title": "Episode 2",
+                            "key": "/library/metadata/698a5570fd42157a8f35197a",
+                            "type": "EPISODE",
+                            "index": 2,
+                            "publicPagesURL": null,
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-02-11T00:00:00.000Z",
+                                "key": "/library/metadata/698a5570fd42157a8f351977",
+                                "type": "SEASON",
+                                "images": null
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Battle of Fates",
+                                "publishedAt": "2026-02-11T00:00:00.000Z",
+                                "key": "/library/metadata/698a5570fd42157a8f351972",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/9/gracenote/94bf8cc37e96c96b2e09e0d6e81f6273.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/o4DOGStruvyfrfKhazBO9UbxRhR.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/o4DOGStruvyfrfKhazBO9UbxRhR.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/9Ja3HbZWcwrSCtdKmaMMO1UdZeJ.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-02-11T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-02-11",
+                            "childCount": null
+                        },
+                        "date": "2026-03-05T19:43:06.000Z",
+                        "id": "43bfdc88-79a7-4f84-9f1f-ceae759fd976"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "698a5570fd42157a8f351979",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://artworks.thetvdb.com/banners/v4/episode/11595897/screencap/698d1403c1516.jpg",
+                                "thumbnail": "https://artworks.thetvdb.com/banners/v4/episode/11595897/screencap/698d1403c1516.jpg",
+                                "art": null
+                            },
+                            "title": "Episode 1",
+                            "key": "/library/metadata/698a5570fd42157a8f351979",
+                            "type": "EPISODE",
+                            "index": 1,
+                            "publicPagesURL": null,
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2026-02-11T00:00:00.000Z",
+                                "key": "/library/metadata/698a5570fd42157a8f351977",
+                                "type": "SEASON",
+                                "images": null
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Battle of Fates",
+                                "publishedAt": "2026-02-11T00:00:00.000Z",
+                                "key": "/library/metadata/698a5570fd42157a8f351972",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/9/gracenote/94bf8cc37e96c96b2e09e0d6e81f6273.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/o4DOGStruvyfrfKhazBO9UbxRhR.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/o4DOGStruvyfrfKhazBO9UbxRhR.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/9Ja3HbZWcwrSCtdKmaMMO1UdZeJ.jpg"
+                                }
+                            },
+                            "publishedAt": "2026-02-11T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-02-11",
+                            "childCount": null
+                        },
+                        "date": "2026-03-05T18:01:20.000Z",
+                        "id": "6d01da43-44d9-4eb1-97a4-2431aa2ffa4b"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "6646bd6262ca77e1d6a100df",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/c/gracenote/cd67992cdf97650c91f69b0fb7a45e52.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/5/gracenote/52087ffb66cd26062cd1db15d5d586c8.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/5/gracenote/52087ffb66cd26062cd1db15d5d586c8.jpg",
+                                "art": "https://metadata-static.plex.tv/e/gracenote/ed5d5eff4346f7ed9e6fd9974a4d40f2.jpg"
+                            },
+                            "title": "Shelter",
+                            "key": "/library/metadata/6646bd6262ca77e1d6a100df",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/shelter-2026",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2026-01-28T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2026,
+                            "originallyAvailableAt": "2026-01-28",
+                            "childCount": null
+                        },
+                        "date": "2026-02-26T17:00:44.000Z",
+                        "id": "575fe702-e2b4-45d7-896a-68e38e6de8b6"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "66c740b51e218ec82366cc6e",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/opc2a91bMpSi1HOj0xBFpUnub9L.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/opc2a91bMpSi1HOj0xBFpUnub9L.jpg",
+                                "art": null
+                            },
+                            "title": "Avsnitt 1",
+                            "key": "/library/metadata/66c740b51e218ec82366cc6e",
+                            "type": "EPISODE",
+                            "index": 1,
+                            "publicPagesURL": "https://watch.plex.tv/show/the-pirate-bay/season/1/episode/1",
+                            "parent": {
+                                "index": 1,
+                                "title": "Season 1",
+                                "publishedAt": "2024-11-08T00:00:00.000Z",
+                                "key": "/library/metadata/643f07d7baa2896e66f8e90d",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": null,
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/rCxeAMyI9ldboHdHhnSWLSlJe7T.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/rCxeAMyI9ldboHdHhnSWLSlJe7T.jpg",
+                                    "art": null
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "The Pirate Bay",
+                                "publishedAt": "2024-11-08T00:00:00.000Z",
+                                "key": "/library/metadata/643f07d7baa2896e66f8e90b",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://image.tmdb.org/t/p/original/x8SmWJbfGOJTkeSkqoBcutadz6n.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/982zd87J02Aq6mMR8EGg5hFuSMq.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/982zd87J02Aq6mMR8EGg5hFuSMq.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/34g75c9cs6m45Y64IMNGwVqGjlW.jpg"
+                                }
+                            },
+                            "publishedAt": "2024-11-08T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2024,
+                            "originallyAvailableAt": "2024-11-08",
+                            "childCount": null
+                        },
+                        "date": "2026-02-22T18:14:37.000Z",
+                        "id": "216f0491-430b-406f-82c9-2b1c30078e20"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d776cf87a53e9001e74d76f",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/QSspMZzohYIB6ckJDxUZF3Ng1G.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/QSspMZzohYIB6ckJDxUZF3Ng1G.jpg",
+                                "art": "https://image.tmdb.org/t/p/original/mbs85hyOdv58hVnqjV491UAbOFl.jpg"
+                            },
+                            "title": "The Little Fox",
+                            "key": "/library/metadata/5d776cf87a53e9001e74d76f",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/the-little-fox",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "1981-12-10T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 1981,
+                            "originallyAvailableAt": "1981-12-10",
+                            "childCount": null
+                        },
+                        "date": "2026-02-18T19:08:35.000Z",
+                        "id": "dfe861e8-7162-4422-8b7f-69a9bbb16e9f"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "5d77683285719b001f3a31e7",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/f/gracenote/f7ae0475ccdf90251fd28655f1a13ae6.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/6/gracenote/6337f3374a4d916a6be2723d4aeb4c8c.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/6/gracenote/6337f3374a4d916a6be2723d4aeb4c8c.jpg",
+                                "art": "https://metadata-static.plex.tv/d/gracenote/d01f1bbb7bbadb2c8d467394fdb90aa3.jpg"
+                            },
+                            "title": "The Jungle Book",
+                            "key": "/library/metadata/5d77683285719b001f3a31e7",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/the-jungle-book",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "1967-10-18T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 1967,
+                            "originallyAvailableAt": "1967-10-18",
+                            "childCount": null
+                        },
+                        "date": "2026-02-18T19:08:32.000Z",
+                        "id": "a765a265-78eb-41db-8efb-e06f8a5998a5"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "676f65b521ceb06885761587",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/e/gracenote/ed353d677dde2dcfd7d0cfbbd6204166.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/e/gracenote/e382d269f53482a7d4c1976b9e5c848b.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/e/gracenote/e382d269f53482a7d4c1976b9e5c848b.jpg",
+                                "art": "https://metadata-static.plex.tv/0/gracenote/0ea14e8e365fa54f5ea77cfbe231090c.jpg"
+                            },
+                            "title": "Exit 8",
+                            "key": "/library/metadata/676f65b521ceb06885761587",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/exit-8-2025-1",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2025-08-28T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2025,
+                            "originallyAvailableAt": "2025-08-28",
+                            "childCount": null
+                        },
+                        "date": "2026-02-15T16:00:46.000Z",
+                        "id": "1527df21-e376-491d-b70f-828bf0babcd1"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "613c7a93b557befd602d1a39",
+                            "images": {
+                                "coverArt": "https://metadata-static.plex.tv/4/gracenote/4737ca9d950d064f98ca42ce22ad1d6b.jpg",
+                                "coverPoster": "https://metadata-static.plex.tv/7/gracenote/7de1c1c634337e3647e2edbfebb77978.jpg",
+                                "thumbnail": "https://metadata-static.plex.tv/7/gracenote/7de1c1c634337e3647e2edbfebb77978.jpg",
+                                "art": "https://metadata-static.plex.tv/f/gracenote/f5fce267bc452d838bb1f5ffd200ee90.jpg"
+                            },
+                            "title": "Studio 666",
+                            "key": "/library/metadata/613c7a93b557befd602d1a39",
+                            "type": "MOVIE",
+                            "index": 0,
+                            "publicPagesURL": "https://watch.plex.tv/movie/studio-666-2022",
+                            "parent": null,
+                            "grandparent": null,
+                            "publishedAt": "2022-02-24T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2022,
+                            "originallyAvailableAt": "2022-02-24",
+                            "childCount": null
+                        },
+                        "date": "2026-02-14T20:30:23.000Z",
+                        "id": "e77b4b8f-bc43-4a7a-9b1c-6153629f3de5"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "68a50bfaf172375446743d47",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/2MKhB6deuwB49g2AedFZqcy2qY8.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/2MKhB6deuwB49g2AedFZqcy2qY8.jpg",
+                                "art": null
+                            },
+                            "title": "The Golden Rule",
+                            "key": "/library/metadata/68a50bfaf172375446743d47",
+                            "type": "EPISODE",
+                            "index": 2,
+                            "publicPagesURL": "https://watch.plex.tv/show/fallout-1/season/2/episode/2",
+                            "parent": {
+                                "index": 2,
+                                "title": "Season 2",
+                                "publishedAt": "2025-12-16T00:00:00.000Z",
+                                "key": "/library/metadata/681f52395088f9f9799f6645",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/0/gracenote/0b0969458af934904ba5c8f188239238.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "art": "https://assets.fanart.tv/fanart/fallout-696da394f00b9.jpg"
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Fallout",
+                                "publishedAt": "2024-04-10T00:00:00.000Z",
+                                "key": "/library/metadata/5f1b325f4e3eb7003f6a4140",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/0/gracenote/022b8401ff677526cc674e16c1d804f6.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
+                                }
+                            },
+                            "publishedAt": "2025-12-24T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2025,
+                            "originallyAvailableAt": "2025-12-24",
+                            "childCount": null
+                        },
+                        "date": "2026-02-09T19:43:53.000Z",
+                        "id": "26d08da7-6a1b-44d7-b818-dabd5875552a"
+                    },
+                    {
+                        "metadataItem": {
+                            "id": "68a50bfaf172375446743d46",
+                            "images": {
+                                "coverArt": null,
+                                "coverPoster": "https://image.tmdb.org/t/p/original/sUOKyZaODDbkSlOH0lxdPygYh4A.jpg",
+                                "thumbnail": "https://image.tmdb.org/t/p/original/sUOKyZaODDbkSlOH0lxdPygYh4A.jpg",
+                                "art": null
+                            },
+                            "title": "The Innovator",
+                            "key": "/library/metadata/68a50bfaf172375446743d46",
+                            "type": "EPISODE",
+                            "index": 1,
+                            "publicPagesURL": "https://watch.plex.tv/show/fallout-1/season/2/episode/1",
+                            "parent": {
+                                "index": 2,
+                                "title": "Season 2",
+                                "publishedAt": "2025-12-16T00:00:00.000Z",
+                                "key": "/library/metadata/681f52395088f9f9799f6645",
+                                "type": "SEASON",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/0/gracenote/0b0969458af934904ba5c8f188239238.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "art": "https://assets.fanart.tv/fanart/fallout-696da394f00b9.jpg"
+                                }
+                            },
+                            "grandparent": {
+                                "index": 0,
+                                "title": "Fallout",
+                                "publishedAt": "2024-04-10T00:00:00.000Z",
+                                "key": "/library/metadata/5f1b325f4e3eb7003f6a4140",
+                                "type": "SHOW",
+                                "images": {
+                                    "coverArt": "https://metadata-static.plex.tv/0/gracenote/022b8401ff677526cc674e16c1d804f6.jpg",
+                                    "coverPoster": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "thumbnail": "https://image.tmdb.org/t/p/original/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+                                    "art": "https://image.tmdb.org/t/p/original/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
+                                }
+                            },
+                            "publishedAt": "2025-12-16T00:00:00.000Z",
+                            "leafCount": null,
+                            "year": 2025,
+                            "originallyAvailableAt": "2025-12-16",
+                            "childCount": null
+                        },
+                        "date": "2026-02-08T19:13:20.000Z",
+                        "id": "bcc548f1-ee8c-4161-9f96-45fc3295cd88"
+                    }
+                ],
+                "pageInfo": {
+                    "hasNextPage": true,
+                    "hasPreviousPage": false,
+                    "endCursor": "MTc3MDU3ODAwMDAwMDpiY2M1NDhmMS1lZThjLTQxNjEtOWY5Ni00NWZjMzI5NWNkODg="
+                }
+            }
+        }
+    }
+}
